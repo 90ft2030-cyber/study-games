@@ -1,0 +1,303 @@
+{
+ "id": "l8-6",
+ "title": "الكوليرا والحنفية المفتوحة",
+ "set": "sea",
+ "cast": [
+  "vibrio",
+  "saud",
+  "noura",
+  "dr"
+ ],
+ "lines": [
+  {
+   "w": "germ",
+   "ar": "أهلًا وسهلًا بالبحر! أنا فيبريو. شكلي فاصلة، وعندي ذيل واحد بس، بس سريع!",
+   "en": "Welcome to the sea! I am Vibrio. I am shaped like a comma, I have just one tail, but I am fast!",
+   "do": [
+    [
+     "vibrio",
+     "enter",
+     "left"
+    ],
+    [
+     "vibrio",
+     "swim"
+    ],
+    [
+     "cam",
+     "dolly",
+     "vibrio"
+    ],
+    [
+     "label",
+     "Vibrio cholerae",
+     "Comma-shaped · Gram − · ONE polar flagellum"
+    ],
+    [
+     "fx",
+     "splash"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "يا حلوه! فاصلة لها شنب!",
+   "en": "How cute! A comma with a moustache!",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "right"
+    ],
+    [
+     "saud",
+     "laugh"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "يحب الوسط القلوي، high pH. حامض المعدة يذبحه، عشان كذا يحتاج عدد خرافي: عشرة أس عشرة.",
+   "en": "It loves alkaline media, high pH. Stomach acid kills it, so it needs a crazy number: ten to the ten.",
+   "do": [
+    [
+     "noura",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "label",
+     "Needs alkaline pH · dose 10¹⁰",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "وأنا آخذ دواء حموضة من شهر...",
+   "en": "And I have been taking an antacid for a month...",
+   "do": [
+    [
+     "label",
+     ""
+    ],
+    [
+     "saud",
+     "think"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ],
+    [
+     "sfx",
+     "scratch"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "يعني فتحت له الباب بنفسك! إذا قل الحامض، يكفيه مية إلى عشرة آلاف بس.",
+   "en": "So you opened the door for it yourself! With less acid, a hundred to ten thousand cells are enough.",
+   "do": [
+    [
+     "dr",
+     "enter",
+     "top"
+    ],
+    [
+     "cam",
+     "low",
+     "dr"
+    ],
+    [
+     "label",
+     "Low acid → only 10² – 10⁴",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "أنا ما أدخل الدم، أنا محترم! أجلس على الجدار، وأفتح الحنفية... وأكسر المقبض!",
+   "en": "I never enter the blood, I am respectable! I sit on the wall, open the tap... and break the handle!",
+   "do": [
+    [
+     "label",
+     "Noninvasive · stays local",
+     ""
+    ],
+    [
+     "prop",
+     "tap",
+     "show",
+     "vibrio"
+    ],
+    [
+     "vibrio",
+     "attack"
+    ],
+    [
+     "cam",
+     "close",
+     "vibrio"
+    ],
+    [
+     "prop",
+     "tap",
+     "break"
+    ],
+    [
+     "fx",
+     "water"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "القصة بالترتيب: B تمسك، A تدخل، تشغل G protein، يشتغل adenylate cyclase، يرتفع cAMP، يطلع الكلور، والمويه تلحقه.",
+   "en": "The story in order: B binds, A enters, switches on the G protein, adenylate cyclase works, cAMP rises, chloride goes out, and water follows.",
+   "do": [
+    [
+     "prop",
+     "toxin_ab5",
+     "show",
+     "dr"
+    ],
+    [
+     "label",
+     "B → A → G protein → Adenylate cyclase → ↑cAMP → Cl⁻ → H2O",
+     ""
+    ],
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "كم تطلع مويه؟",
+   "en": "How much water comes out?",
+   "do": [
+    [
+     "label",
+     ""
+    ],
+    [
+     "saud",
+     "sad"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "لتر كل ساعة. زي مويه الرز. ومن غير علاج يموت من أربعين إلى ستين بالمية.",
+   "en": "One litre every hour. Like rice water. Untreated, forty to sixty percent die.",
+   "do": [
+    [
+     "label",
+     "1 L / hour · Rice-water stool",
+     "Untreated mortality 40–60%"
+    ],
+    [
+     "fx",
+     "water"
+    ],
+    [
+     "saud",
+     "faint"
+    ],
+    [
+     "cam",
+     "shake",
+     "saud"
+    ],
+    [
+     "light",
+     "dark"
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "سم الكوليرا يشبه الـLT حق ETEC. وش الفرق اللي يحبه الدكتور؟",
+    "o": [
+     "Cholera toxin gene is on the chromosome, LT is on a plasmid",
+     "Cholera toxin blocks the 60S ribosome, LT raises cAMP",
+     "LT is an AB5 toxin while cholera toxin is not"
+    ],
+    "a": 0,
+    "why": "اثنينهم يرفعون cAMP. الفرق مكان الجين: الكوليرا بالكروموسوم، و LT بالبلازميد."
+   }
+  },
+  {
+   "w": "dr",
+   "ar": "العلاج رقم واحد: سوائل وأملاح بسرعة، والوفيات تنزل تحت واحد بالمية. والمضاد المختار: doxycycline.",
+   "en": "Treatment number one: fast fluids and electrolytes, and deaths fall below one percent. The drug of choice: doxycycline.",
+   "do": [
+    [
+     "light",
+     "sunset"
+    ],
+    [
+     "prop",
+     "iv_drip",
+     "pop",
+     "saud"
+    ],
+    [
+     "label",
+     "Fluids first → mortality < 1%",
+     "Drug of choice: Doxycycline"
+    ],
+    [
+     "cam",
+     "wide"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "وآخر شي: فوق ميتين نوع، بس اثنين يسوون وباء: O1 و O139.",
+   "en": "Last thing: over two hundred serogroups, but only two cause epidemics: O1 and O139.",
+   "do": [
+    [
+     "label",
+     "Epidemic: O1 and O139 ONLY",
+     ""
+    ],
+    [
+     "noura",
+     "point"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "vibrio",
+     "die"
+    ]
+   ]
+  }
+ ]
+}

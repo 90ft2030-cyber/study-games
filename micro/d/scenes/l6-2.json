@@ -1,0 +1,166 @@
+{
+ "id": "l6-2",
+ "title": "فندق الرئة",
+ "set": "hospital",
+ "cast": [
+  "pneumococcus",
+  "pseudomonas",
+  "mycoplasma",
+  "legionella",
+  "dr",
+  "saud"
+ ],
+ "lines": [
+  {
+   "w": "dr",
+   "ar": "الالتهاب الرئوي نوعين: من برا المستشفى، ومن داخلها بعد ثمان وأربعين ساعة.",
+   "en": "Pneumonia comes in two kinds: from outside the hospital, and from inside after forty-eight hours.",
+   "do": [
+    [
+     "dr",
+     "enter",
+     "top"
+    ],
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ],
+    [
+     "label",
+     "CAP = Community     HAP = after 48 h in hospital",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "برا المستشفى أنا الملك! نيوموكوكس، آخذ فص كامل من الرئة.",
+   "en": "Outside the hospital I am king! Pneumococcus, I take a whole lobe of the lung.",
+   "do": [
+    [
+     "pneumococcus",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "low",
+     "pneumococcus"
+    ],
+    [
+     "label",
+     "S. pneumoniae = CAP",
+     "Lobar pneumonia"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وداخل المستشفى أنا! سودوموناس، ساكن بجهاز التنفس.",
+   "en": "Inside it is me! Pseudomonas, living in the ventilator.",
+   "do": [
+    [
+     "pseudomonas",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "low",
+     "pseudomonas"
+    ],
+    [
+     "label",
+     "Pseudomonas = VAP + Cystic fibrosis",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وأنا مايكوبلازما. ما عندي جدار، وأمشّيك بالسوق وأنت مريض.",
+   "en": "I am Mycoplasma. I have no wall, and I let you walk round the mall while ill.",
+   "do": [
+    [
+     "mycoplasma",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "close",
+     "mycoplasma"
+    ],
+    [
+     "label",
+     "Mycoplasma = Atypical pneumonia",
+     "No cell wall"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "الفندق حلو، والمكيف بارد، والدش قوي!",
+   "en": "Nice hotel, cold air conditioning, strong shower!",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "right"
+    ],
+    [
+     "saud",
+     "dance"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ],
+    [
+     "label",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "والدش فيه أنا! ليجيونيلا. أدخل مع البخار.",
+   "en": "And I am in the shower! Legionella. I come in with the mist.",
+   "do": [
+    [
+     "legionella",
+     "enter",
+     "right"
+    ],
+    [
+     "fx",
+     "water"
+    ],
+    [
+     "cam",
+     "low",
+     "legionella"
+    ],
+    [
+     "label",
+     "Legionella = Legionnaires' + Pontiac fever",
+     "Water aerosols"
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "مريض على جهاز تنفس من خمس أيام، جاه التهاب رئة. أقرب واحد؟",
+    "o": [
+     "Pseudomonas aeruginosa",
+     "S. pneumoniae",
+     "Mycoplasma pneumoniae"
+    ],
+    "a": 0,
+    "why": "VAP = Pseudomonas. ‏S. pneumoniae أشهر برا المستشفى."
+   }
+  }
+ ]
+}

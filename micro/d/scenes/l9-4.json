@@ -1,0 +1,207 @@
+{
+ "id": "l9-4",
+ "title": "السباحة بالحامض",
+ "set": "gut",
+ "cast": [
+  "hpylori",
+  "saud",
+  "dr",
+  "noura"
+ ],
+ "lines": [
+  {
+   "w": "germ",
+   "ar": "أنا هيليكوباكتر! المعدة حامض يذوّب المسمار؟ عادي، معي مظلة!",
+   "en": "I am Helicobacter! Stomach acid that melts nails? No problem, I have an umbrella!",
+   "do": [
+    [
+     "hpylori",
+     "enter",
+     "left"
+    ],
+    [
+     "hpylori",
+     "swim"
+    ],
+    [
+     "cam",
+     "low",
+     "hpylori"
+    ],
+    [
+     "label",
+     "Helicobacter pylori",
+     "Spiral · Gram − · Motile"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "المظلة اسمها urease. يعادل الحامض، ثم يسبح بالذيل، ثم يلصق بالجدار.",
+   "en": "The umbrella is called urease. It neutralises acid, swims with its tail, then sticks to the wall.",
+   "do": [
+    [
+     "dr",
+     "enter",
+     "right"
+    ],
+    [
+     "prop",
+     "umbrella",
+     "pop",
+     "dr"
+    ],
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ],
+    [
+     "label",
+     "1 Urease   2 Flagella   3 Adhesion",
+     "عادل · اسبح · الصق"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "يعني داخل بطني واحد بمظلة يسبح؟ وأنا أقول ليش أحس بحرقان!",
+   "en": "So there is someone with an umbrella swimming inside me? No wonder it burns!",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "left"
+    ],
+    [
+     "saud",
+     "panic"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ],
+    [
+     "fx",
+     "fire"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "ما أدخل الجدار، بس أرمي عليه. CagA تجيب السرطان، و VacA تسوي فقاعات!",
+   "en": "I do not enter the wall, I just throw things at it. CagA brings cancer, and VacA makes bubbles!",
+   "do": [
+    [
+     "hpylori",
+     "attack"
+    ],
+    [
+     "fx",
+     "bubbles"
+    ],
+    [
+     "label",
+     "CagA = Cancer     VacA = Vacuoles",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "تسعين بالمية من القرح اللي مو من الأدوية سببها هذا.",
+   "en": "Ninety percent of ulcers not caused by drugs are because of this one.",
+   "do": [
+    [
+     "noura",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "label",
+     "90% of non-drug ulcers",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "التشخيص: انفخ. اختبار النفس، urea breath test. والعلاج: PPI مع مضادات لين أربعطعش يوم.",
+   "en": "Diagnosis: just blow. The urea breath test. Treatment: a PPI with antibiotics for up to fourteen days.",
+   "do": [
+    [
+     "cam",
+     "over",
+     "dr"
+    ],
+    [
+     "label",
+     "Urea breath test",
+     "PPI + antibiotics · up to 14 days"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "فيها بزموث؟ هذي quadruple. مضادين بدونه؟ triple. ثلاث مضادات سوا؟ concomitant.",
+   "en": "Has bismuth? Quadruple. Two antibiotics without it? Triple. Three antibiotics together? Concomitant.",
+   "do": [
+    [
+     "noura",
+     "point"
+    ],
+    [
+     "label",
+     "Bismuth = QUADRUPLE",
+     "2 antibiotics = Triple · 3 antibiotics = Concomitant"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "PPI + clarithromycin + amoxicillin + metronidazole. وش اسمها؟",
+    "o": [
+     "Concomitant",
+     "Quadruple",
+     "Triple"
+    ],
+    "a": 0,
+    "why": "ثلاث مضادات مع PPI وبدون bismuth = concomitant. لا يغرك إن الأدوية أربعة."
+   }
+  },
+  {
+   "w": "germ",
+   "ar": "لا! مظلتي! مظلتي انكسرت!",
+   "en": "No! My umbrella! My umbrella is broken!",
+   "do": [
+    [
+     "hpylori",
+     "die"
+    ],
+    [
+     "fx",
+     "splash"
+    ],
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "label",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "id": "l10-1",
+ "title": "الطريق لفوق",
+ "set": "kidneys",
+ "cast": [
+  "saud",
+  "ecoli",
+  "dr",
+  "noura"
+ ],
+ "lines": [
+  {
+   "w": "saud",
+   "ar": "رحت الحمام عشر مرات من الصبح! حتى باب الحمام صار يسلم علي!",
+   "en": "I went to the bathroom ten times since morning! Even the door says hello to me!",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "left"
+    ],
+    [
+     "saud",
+     "run"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "حرقان، ومستعجل، وكثير. هذي cystitis، بالمثانة. لو زادت حرارة، يعني وصلت الكلية.",
+   "en": "Burning, urgency, frequency. That is cystitis, in the bladder. Add fever, and it has reached the kidney.",
+   "do": [
+    [
+     "dr",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ],
+    [
+     "label",
+     "Cystitis: dysuria · urgency · frequency",
+     "+ Fever = Pyelonephritis"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "أنا UPEC! مو أي إي كولاي. معي حبال تسلق اسمها P fimbriae!",
+   "en": "I am UPEC! Not just any E. coli. I have climbing ropes called P fimbriae!",
+   "do": [
+    [
+     "ecoli",
+     "enter",
+     "left"
+    ],
+    [
+     "ecoli",
+     "stick"
+    ],
+    [
+     "cam",
+     "low",
+     "ecoli"
+    ],
+    [
+     "label",
+     "UPEC · P fimbriae",
+     "P = Pyelonephritis pili"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "ومعه درع يمنع البلع، K antigen. وقنبلة تكسر الخلايا، hemolysin.",
+   "en": "It also has a shield against phagocytes, the K antigen, and a bomb that breaks cells, hemolysin.",
+   "do": [
+    [
+     "noura",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "prop",
+     "shield",
+     "pop",
+     "noura"
+    ],
+    [
+     "label",
+     "K antigen = Shield     Hemolysin = Bomb",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "يعني داخل بطني متسلق جبال معه درع وقنبلة؟",
+   "en": "So I have a mountain climber inside me with a shield and a bomb?",
+   "do": [
+    [
+     "saud",
+     "faint"
+    ],
+    [
+     "cam",
+     "shake",
+     "saud"
+    ],
+    [
+     "label",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "المسببات مهمة جدًا بالفاينل. السالبة أربع: E. coli، كلبسيلا، سودوموناس، وبروتيوس.",
+   "en": "The causes are very important for the final. Four Gram-negatives: E. coli, Klebsiella, Pseudomonas and Proteus.",
+   "do": [
+    [
+     "cam",
+     "low",
+     "dr"
+    ],
+    [
+     "label",
+     "Gram − : E. coli · Klebsiella · Pseudomonas · Proteus",
+     "⭐ Final exam"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "والموجبة أربع: إنتيروكوكس، وستربت B، وستاف أوريوس، وستاف سابروفيتيكس.",
+   "en": "And four Gram-positives: Enterococcus, group B strep, Staph aureus and Staph saprophyticus.",
+   "do": [
+    [
+     "label",
+     "Gram + : Enterococcus · GBS · S. aureus · S. saprophyticus",
+     "⭐ Final exam"
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "وحدة عندها dysuria و frequency، ومعها حرارة وألم خاصرة. وين العدوى؟",
+    "o": [
+     "Kidney",
+     "Bladder",
+     "Urethra"
+    ],
+    "a": 0,
+    "why": "الحرارة وألم الخاصرة = pyelonephritis."
+   }
+  }
+ ]
+}

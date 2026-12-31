@@ -1,0 +1,266 @@
+{
+ "id": "l8-1",
+ "title": "السمبوسة المشبوهة",
+ "set": "street",
+ "cast": [
+  "saud",
+  "noura",
+  "dr"
+ ],
+ "lines": [
+  {
+   "w": "saud",
+   "ar": "يا سلام! سمبوسة بريال! وطايحة على الأرض بعد، يعني نكهة زيادة!",
+   "en": "Wow! A samosa for one riyal! And it fell on the ground, so extra flavour!",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ],
+    [
+     "saud",
+     "jump"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "سعود، فيها ذبانة تسلم عليك. ناوي تاكل، ولا ناوي تموت؟",
+   "en": "Saud, a fly on it is waving at you. Are you planning to eat, or to die?",
+   "do": [
+    [
+     "noura",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "fx",
+     "question"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "بسم الله... أمم! لذيذة! وش بيصير يعني؟",
+   "en": "Here goes... mmm! Delicious! What could possibly happen?",
+   "do": [
+    [
+     "saud",
+     "hold",
+     "samosa"
+    ],
+    [
+     "cam",
+     "dolly",
+     "saud"
+    ],
+    [
+     "sfx",
+     "boing"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "لحظة! الميكروب ما يمرضك إلا بشرطين. الأول: عدد كافي، sufficient number. والثاني: يهرب من دفاعات الـ upper GIT.",
+   "en": "Wait! A microbe needs two things to make you ill. First, a sufficient number. Second, it must evade the upper GIT defenses.",
+   "do": [
+    [
+     "dr",
+     "enter",
+     "top"
+    ],
+    [
+     "cam",
+     "low",
+     "dr"
+    ],
+    [
+     "label",
+     "Sufficient number + Evade defenses",
+     "شرطين عشان تمرض"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "بطني... يغني! يغني راب!",
+   "en": "My tummy... is singing! It is rapping!",
+   "do": [
+    [
+     "label",
+     ""
+    ],
+    [
+     "saud",
+     "panic"
+    ],
+    [
+     "cam",
+     "shake",
+     "saud"
+    ],
+    [
+     "sfx",
+     "fart"
+    ],
+    [
+     "fx",
+     "smoke"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "جوا بطنه ثلاث طرق للخراب. تكاثر، يعني multiplication، يسوي التهاب سطحي. توكسين، يعني toxin، زي الكوليرا. وغزو، يعني invasion، يوصل للدم.",
+   "en": "Inside, there are three ways to do damage. Multiplication gives superficial inflammation. Toxin, as in cholera. And invasion, which reaches the blood.",
+   "do": [
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "label",
+     "1 Multiplication  2 Toxin  3 Invasion",
+     "التهاب سطحي · سم · غزو للدم"
+    ],
+    [
+     "fx",
+     "zoomlines"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "احفظها كذا: الحرامي يا يزحم البيت، يا يرش سم، يا يكسر الجدار ويدخل.",
+   "en": "Remember it like this: the burglar crowds the house, sprays poison, or breaks the wall and gets in.",
+   "do": [
+    [
+     "noura",
+     "point"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "fx",
+     "toxin"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "والحين شف البراز، هو اللي يفضح الميكروب. مويه بس؟ هذا enterotoxin. دم وصديد؟ هذا invasive، يعني كسر الجدار.",
+   "en": "Now look at the stool, it gives the microbe away. Only water? That is an enterotoxin. Blood and pus? That is invasive: the wall is broken.",
+   "do": [
+    [
+     "label",
+     "Watery = Enterotoxin   |   Bloody = Invasive",
+     "مويه = سم · دم = غزو"
+    ],
+    [
+     "dr",
+     "point"
+    ],
+    [
+     "cam",
+     "over",
+     "dr"
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "براز سعود مويه صافية، بدون دم وبدون حرارة. وش السبب الأقرب؟",
+    "o": [
+     "Enterotoxin production",
+     "Invasion with mucosal damage",
+     "Mesenteric lymphadenitis"
+    ],
+    "a": 0,
+    "why": "مويه بدون دم ولا حرارة = البكتيريا ما دخلت الخلية، بس رمت enterotoxin."
+   }
+  },
+  {
+   "w": "saud",
+   "ar": "يعني أنا مو مريض، أنا نافورة!",
+   "en": "So I am not ill, I am a fountain!",
+   "do": [
+    [
+     "label",
+     ""
+    ],
+    [
+     "saud",
+     "run"
+    ],
+    [
+     "fx",
+     "water"
+    ],
+    [
+     "cam",
+     "wide"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "وانتبه للأسماء: gastroenteritis غثيان وترجيع وإسهال. dysentery دم وصديد وحرارة ومغص، ومكانها الأمعاء الغليظة. و enterocolitis الصغيرة والغليظة سوا.",
+   "en": "Watch the names. Gastroenteritis: nausea, vomiting, diarrhoea. Dysentery: blood, pus, fever, cramps, in the large intestine. Enterocolitis: small and large together.",
+   "do": [
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "label",
+     "Dysentery = Blood + Pus + Fever",
+     "Large intestine"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "والسمبوسة؟ ارمها يا ولدي. ارمها بعيد.",
+   "en": "And the samosa? Throw it away, son. Far away.",
+   "do": [
+    [
+     "label",
+     ""
+    ],
+    [
+     "prop",
+     "samosa",
+     "spin"
+    ],
+    [
+     "dr",
+     "idle"
+    ],
+    [
+     "fx",
+     "explosion"
+    ],
+    [
+     "cam",
+     "wide"
+    ]
+   ]
+  }
+ ]
+}

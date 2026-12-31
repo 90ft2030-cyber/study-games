@@ -1,0 +1,290 @@
+{
+ "id": "l8-2",
+ "title": "E. coli في المطار",
+ "set": "airport",
+ "cast": [
+  "saud",
+  "noura",
+  "ecoli",
+  "dr"
+ ],
+ "lines": [
+  {
+   "w": "germ",
+   "ar": "أنا إي كولاي! ساكن ببطنك من زمان، ومؤدب، وأدفع الإيجار. أنا normal flora!",
+   "en": "I am E. coli! I have lived in your gut for ages, polite, paying the rent. I am normal flora!",
+   "do": [
+    [
+     "ecoli",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "close",
+     "ecoli"
+    ],
+    [
+     "ecoli",
+     "idle"
+    ],
+    [
+     "label",
+     "E. coli",
+     "Gram −  ·  Motile  ·  Lactose +"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "مؤدب لين يلقى سلاح. إذا أخذ virulence factor صار مجرم. القاعدة: إي كولاي مؤدب، زائد سلاح، يساوي مرض.",
+   "en": "Polite until it finds a weapon. With a virulence factor it turns criminal. Harmless E. coli plus a weapon equals disease.",
+   "do": [
+    [
+     "noura",
+     "enter",
+     "right"
+    ],
+    [
+     "noura",
+     "point"
+    ],
+    [
+     "label",
+     "E. coli + Virulence factor = DISEASE",
+     ""
+    ],
+    [
+     "ecoli",
+     "attack"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "أنا مسافر! جوازي جاهز، وشنطتي جاهزة، وبطني... دقيقة.",
+   "en": "I am travelling! Passport ready, bag ready, and my tummy... one minute.",
+   "do": [
+    [
+     "label",
+     ""
+    ],
+    [
+     "saud",
+     "enter",
+     "left"
+    ],
+    [
+     "saud",
+     "hold",
+     "passport_plane"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "هلا بالمسافر! أنا ETEC. حرف T يعني Traveller، ويعني بعد Toxin، ويعني Toilet!",
+   "en": "Welcome, traveller! I am ETEC. T is for Traveller, for Toxin, and for Toilet!",
+   "do": [
+    [
+     "ecoli",
+     "laugh"
+    ],
+    [
+     "cam",
+     "low",
+     "ecoli"
+    ],
+    [
+     "label",
+     "ETEC : T = Traveller, Toxin, Toilet",
+     ""
+    ],
+    [
+     "sfx",
+     "laugh"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "ETEC يمسك بالجدار بالـ pili، ويرمي توكسينين: LT يخرب بالحرارة، و ST يتحمل الحرارة. اللتين يطلعون كلور ومويه.",
+   "en": "ETEC holds the wall with pili and throws two toxins: LT, destroyed by heat, and ST, which survives heat. Both push out chloride and water.",
+   "do": [
+    [
+     "dr",
+     "enter",
+     "right"
+    ],
+    [
+     "prop",
+     "lt_st",
+     "show",
+     "dr"
+    ],
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ],
+    [
+     "label",
+     "LT = heat Labile    ST = heat Stable",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "كم مويه بتطلع يعني؟ كوب؟ كوبين؟",
+   "en": "How much water are we talking? One cup? Two?",
+   "do": [
+    [
+     "label",
+     ""
+    ],
+    [
+     "saud",
+     "think"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "عشرين لتر باليوم يا سعود. عشرين. ولونها زي مويه الرز.",
+   "en": "Twenty litres a day, Saud. Twenty. And it looks like rice water.",
+   "do": [
+    [
+     "label",
+     "Up to 20 L / day",
+     "Rice-water stool"
+    ],
+    [
+     "cam",
+     "shake",
+     "saud"
+    ],
+    [
+     "saud",
+     "faint"
+    ],
+    [
+     "fx",
+     "water"
+    ],
+    [
+     "sfx",
+     "splash"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "ولا تخربط: عشرين لتر باليوم هذي ETEC. أما لتر بالساعة فهذي الكوليرا.",
+   "en": "Do not mix them up: twenty litres a day is ETEC. One litre an hour is cholera.",
+   "do": [
+    [
+     "noura",
+     "point"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "label",
+     "ETEC 20 L/day   |   Cholera 1 L/hour",
+     ""
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "مسافر رجع بإسهال مائي شديد زي مويه الرز، بدون دم. البكتيريا عندها pili وترمي سم يخرب بالحرارة وسم يتحملها. مين؟",
+    "o": [
+     "ETEC",
+     "EHEC",
+     "EIEC",
+     "EPEC"
+    ],
+    "a": 0,
+    "why": "LT و ST مع Traveller = ETEC. ‏EHEC سمه Shiga-like ويطلع دم."
+   }
+  },
+  {
+   "w": "germ",
+   "ar": "وعندي أخوي الصغير EPEC. ما عنده ولا سم! بس يلصق بالأمعاء الدقيقة ويزعج البزران.",
+   "en": "And my little brother EPEC has no toxin at all! He just sticks to the small intestine and bothers babies.",
+   "do": [
+    [
+     "label",
+     "EPEC : P = Pediatric, no toxin",
+     "Infants · adheres only"
+    ],
+    [
+     "ecoli",
+     "stick"
+    ],
+    [
+     "cam",
+     "close",
+     "ecoli"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "والعلاج؟ أعطوني مضاد! أقوى مضاد! أبي اللي لونه أحمر!",
+   "en": "And the treatment? Give me an antibiotic! The strongest! The red one!",
+   "do": [
+    [
+     "label",
+     ""
+    ],
+    [
+     "saud",
+     "jump"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "لا. إسهال إي كولاي ما نعطيه مضاد. سوائل وأملاح، وبس. خصوصًا للأطفال.",
+   "en": "No. For E. coli diarrhoea we do not give antibiotics. Fluids and electrolytes, that is it. Especially for children.",
+   "do": [
+    [
+     "prop",
+     "iv_drip",
+     "pop",
+     "dr"
+    ],
+    [
+     "label",
+     "No antibiotics → Fluids + Electrolytes",
+     ""
+    ],
+    [
+     "cam",
+     "low",
+     "dr"
+    ]
+   ]
+  }
+ ]
+}

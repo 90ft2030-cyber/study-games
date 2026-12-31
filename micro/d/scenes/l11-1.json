@@ -1,0 +1,187 @@
+{
+ "id": "l11-1",
+ "title": "الزنبرك اللي ما يوجع",
+ "set": "clinic",
+ "cast": [
+  "treponema",
+  "saud",
+  "dr",
+  "noura"
+ ],
+ "lines": [
+  {
+   "w": "germ",
+   "ar": "أنا تريبونيما! زنبرك أنيق، ألف وأدور، وما أحد يحس فيني.",
+   "en": "I am Treponema! An elegant spring. I twist and turn, and nobody feels me.",
+   "do": [
+    [
+     "treponema",
+     "enter",
+     "left"
+    ],
+    [
+     "treponema",
+     "swim"
+    ],
+    [
+     "cam",
+     "low",
+     "treponema"
+    ],
+    [
+     "label",
+     "Treponema pallidum",
+     "Spirochete · Dark-field · Never cultured"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "المرحلة الأولى: قرحة وحدة، صلبة، ونظيفة، وما توجع. chancre.",
+   "en": "Stage one: a single ulcer, hard, clean and painless. The chancre.",
+   "do": [
+    [
+     "dr",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ],
+    [
+     "label",
+     "1 PRIMARY : Painless hard chancre",
+     "2–10 weeks"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "ما توجع؟ وراحت لحالها؟ خلاص يعني تعافيت، مع السلامة!",
+   "en": "Painless? And it went away by itself? Then I am cured, goodbye!",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "left"
+    ],
+    [
+     "saud",
+     "dance"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "اجلس! راحت القرحة، بس البكتيريا بالدم. Healing does not mean cured.",
+   "en": "Sit down! The ulcer went, but the bacteria are in the blood. Healing does not mean cured.",
+   "do": [
+    [
+     "noura",
+     "enter",
+     "right"
+    ],
+    [
+     "noura",
+     "angry"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "label",
+     "Healing ≠ Cured",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "المرحلة الثانية: طفح على الكفين والقدمين. ثم كامنة، بدون أعراض، والتحليل موجب.",
+   "en": "Stage two: a rash on the palms and soles. Then latent: no symptoms, but the blood test is positive.",
+   "do": [
+    [
+     "cam",
+     "over",
+     "dr"
+    ],
+    [
+     "label",
+     "2 SECONDARY : Rash on palms + soles",
+     "LATENT : no symptoms, serology +"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وبعد سنين... أزور القلب، والمخ، وأترك gummas للذكرى!",
+   "en": "And years later... I visit the heart, the brain, and leave gummas as souvenirs!",
+   "do": [
+    [
+     "treponema",
+     "attack"
+    ],
+    [
+     "light",
+     "red"
+    ],
+    [
+     "cam",
+     "low",
+     "treponema"
+    ],
+    [
+     "label",
+     "3 TERTIARY : Gummas · Neurosyphilis · Aortitis",
+     "Years later"
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "واحد عنده طفح أحمر على كفوفه وباطن قدمه، وكان عنده قرحة وراحت. أي مرحلة؟",
+    "o": [
+     "Secondary",
+     "Primary",
+     "Tertiary"
+    ],
+    "a": 0,
+    "why": "اثنين = كفين وقدمين."
+   }
+  },
+  {
+   "w": "dr",
+   "ar": "والعلاج واحد لكل المراحل: Penicillin G. وإذا جته رجفة وحرارة بعد الجرعة، فالبكتيريا تموت، مو حساسية.",
+   "en": "One treatment for every stage: penicillin G. Chills and fever after the dose mean the bacteria are dying, not an allergy.",
+   "do": [
+    [
+     "light",
+     "normal"
+    ],
+    [
+     "treponema",
+     "die"
+    ],
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ],
+    [
+     "label",
+     "Penicillin G",
+     "Fever + chills after dose = Jarisch–Herxheimer"
+    ]
+   ]
+  }
+ ]
+}

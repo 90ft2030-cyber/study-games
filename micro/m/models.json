@@ -1,0 +1,1384 @@
+{
+ "ecoli": {
+  "file": "ecoli.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 2.309,
+  "width": 2.162,
+  "depth": 1.539,
+  "kind": "microbe",
+  "kb": 476,
+  "tris": 15584,
+  "draws": 7,
+  "credit": "original, CC0"
+ },
+ "shigella": {
+  "file": "shigella.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.645,
+  "width": 1.69,
+  "depth": 1.217,
+  "kind": "microbe",
+  "kb": 387,
+  "tris": 13644,
+  "draws": 9,
+  "credit": "original, CC0"
+ },
+ "salmonella": {
+  "file": "salmonella.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 2.107,
+  "width": 2.189,
+  "depth": 1.56,
+  "kind": "microbe",
+  "kb": 496,
+  "tris": 16312,
+  "draws": 8,
+  "credit": "original, CC0"
+ },
+ "vibrio": {
+  "file": "vibrio.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.921,
+  "width": 2.638,
+  "depth": 1.248,
+  "kind": "microbe",
+  "kb": 393,
+  "tris": 14342,
+  "draws": 8,
+  "credit": "original, CC0"
+ },
+ "podium_ok": {
+  "file": "podium_ok.glb",
+  "anims": [
+   "idle",
+   "win"
+  ],
+  "height": 1.785,
+  "width": 2.324,
+  "depth": 2.32,
+  "kind": "prop",
+  "kb": 104,
+  "tris": 3424,
+  "draws": 8,
+  "credit": "original, CC0",
+  "nodes": [
+   "trophy",
+   "tick0",
+   "tick1",
+   "tick2"
+  ],
+  "top": 0.9
+ },
+ "podium_no": {
+  "file": "podium_no.glb",
+  "anims": [
+   "idle",
+   "drop"
+  ],
+  "height": 1.564,
+  "width": 2.384,
+  "depth": 2.403,
+  "kind": "prop",
+  "kb": 139,
+  "tris": 3476,
+  "draws": 12,
+  "credit": "original, CC0",
+  "nodes": [
+   "anvil",
+   "x0",
+   "x1",
+   "x2",
+   "spark0",
+   "spark1",
+   "spark2",
+   "spark3",
+   "spark4"
+  ],
+  "top": 0.89
+ },
+ "podium_quiz": {
+  "file": "podium_quiz.glb",
+  "anims": [
+   "idle"
+  ],
+  "height": 2.016,
+  "width": 2.009,
+  "depth": 2.32,
+  "kind": "prop",
+  "kb": 172,
+  "tris": 8332,
+  "draws": 8,
+  "credit": "original, CC0",
+  "nodes": [
+   "book",
+   "brain",
+   "ring"
+  ],
+  "top": 0.9
+ },
+ "questioncube": {
+  "file": "questioncube.glb",
+  "anims": [
+   "idle",
+   "pop"
+  ],
+  "height": 1.279,
+  "width": 1.133,
+  "depth": 1.09,
+  "kind": "prop",
+  "kb": 66,
+  "tris": 2940,
+  "draws": 2,
+  "credit": "original, CC0",
+  "nodes": [
+   "cube"
+  ]
+ },
+ "toxin_ab5": {
+  "file": "toxin_ab5.glb",
+  "anims": [
+   "idle",
+   "enter"
+  ],
+  "height": 1.705,
+  "width": 1.667,
+  "depth": 1.592,
+  "kind": "prop",
+  "kb": 190,
+  "tris": 8814,
+  "draws": 12,
+  "credit": "original, CC0",
+  "nodes": [
+   "B",
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "B5",
+   "A"
+  ]
+ },
+ "lt_st": {
+  "file": "lt_st.glb",
+  "anims": [
+   "idle",
+   "melt"
+  ],
+  "height": 1.939,
+  "width": 2.27,
+  "depth": 1.013,
+  "kind": "prop",
+  "kb": 115,
+  "tris": 5084,
+  "draws": 7,
+  "credit": "original, CC0",
+  "nodes": [
+   "LT",
+   "ST",
+   "puddle",
+   "flame"
+  ]
+ },
+ "ribosome60": {
+  "file": "ribosome60.glb",
+  "anims": [
+   "idle",
+   "stop"
+  ],
+  "height": 2.507,
+  "width": 2.57,
+  "depth": 1.505,
+  "kind": "prop",
+  "kb": 215,
+  "tris": 10542,
+  "draws": 7,
+  "credit": "original, CC0",
+  "nodes": [
+   "S60",
+   "S40",
+   "mrna",
+   "trna",
+   "chain"
+  ]
+ },
+ "intestine_wall": {
+  "file": "intestine_wall.glb",
+  "anims": [
+   "idle",
+   "flood"
+  ],
+  "height": 1.497,
+  "width": 3.134,
+  "depth": 1.8,
+  "kind": "prop",
+  "kb": 367,
+  "tris": 14360,
+  "draws": 2,
+  "credit": "original, CC0",
+  "tile": 3.0
+ },
+ "tap": {
+  "file": "tap.glb",
+  "anims": [
+   "idle",
+   "run"
+  ],
+  "height": 1.184,
+  "width": 1.1,
+  "depth": 0.52,
+  "kind": "prop",
+  "kb": 88,
+  "tris": 4240,
+  "draws": 8,
+  "credit": "original, CC0",
+  "nodes": [
+   "handle",
+   "stream",
+   "splash",
+   "drop0",
+   "drop1",
+   "drop2"
+  ]
+ },
+ "toilet": {
+  "file": "toilet.glb",
+  "anims": [
+   "idle",
+   "flush"
+  ],
+  "height": 1.689,
+  "width": 0.92,
+  "depth": 1.338,
+  "kind": "prop",
+  "kb": 79,
+  "tris": 3416,
+  "draws": 9,
+  "credit": "original, CC0",
+  "nodes": [
+   "water",
+   "seat",
+   "lid",
+   "handle",
+   "b0",
+   "b1",
+   "b2",
+   "b3"
+  ]
+ },
+ "passport_plane": {
+  "file": "passport_plane.glb",
+  "anims": [
+   "idle"
+  ],
+  "height": 1.425,
+  "width": 2.457,
+  "depth": 0.94,
+  "kind": "prop",
+  "kb": 93,
+  "tris": 3784,
+  "draws": 7,
+  "credit": "original, CC0",
+  "nodes": [
+   "passport",
+   "orbit",
+   "plane",
+   "cloud0",
+   "cloud1"
+  ]
+ },
+ "gallbladder": {
+  "file": "gallbladder.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.915,
+  "width": 1.574,
+  "depth": 1.183,
+  "kind": "organ",
+  "kb": 249,
+  "tris": 8552,
+  "draws": 6,
+  "credit": "original, CC0"
+ },
+ "ricebowl": {
+  "file": "ricebowl.glb",
+  "anims": [
+   "idle"
+  ],
+  "height": 1.587,
+  "width": 1.354,
+  "depth": 1.212,
+  "kind": "prop",
+  "kb": 92,
+  "tris": 4688,
+  "draws": 6,
+  "credit": "original, CC0",
+  "nodes": [
+   "bowl",
+   "s0",
+   "s1",
+   "s2",
+   "s3"
+  ]
+ },
+ "iv_drip": {
+  "file": "iv_drip.glb",
+  "anims": [
+   "idle"
+  ],
+  "height": 2.278,
+  "width": 1.068,
+  "depth": 0.82,
+  "kind": "prop",
+  "kb": 91,
+  "tris": 4010,
+  "draws": 10,
+  "credit": "original, CC0",
+  "nodes": [
+   "bag",
+   "drop"
+  ]
+ },
+ "pill_doxy": {
+  "file": "pill_doxy.glb",
+  "anims": [
+   "idle",
+   "open"
+  ],
+  "height": 1.234,
+  "width": 0.701,
+  "depth": 0.61,
+  "kind": "prop",
+  "kb": 71,
+  "tris": 2976,
+  "draws": 8,
+  "credit": "original, CC0",
+  "nodes": [
+   "pill",
+   "capA",
+   "capB",
+   "g0",
+   "g1",
+   "g2",
+   "g3",
+   "g4",
+   "g5"
+  ]
+ },
+ "kidney": {
+  "file": "kidney.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.924,
+  "width": 1.635,
+  "depth": 0.996,
+  "kind": "organ",
+  "kb": 243,
+  "tris": 9048,
+  "draws": 5,
+  "credit": "original, CC0"
+ },
+ "hourglass": {
+  "file": "hourglass.glb",
+  "anims": [
+   "idle",
+   "flip"
+  ],
+  "height": 1.56,
+  "width": 0.88,
+  "depth": 0.88,
+  "kind": "prop",
+  "kb": 55,
+  "tris": 2488,
+  "draws": 6,
+  "credit": "original, CC0",
+  "nodes": [
+   "glass",
+   "top",
+   "bot",
+   "fall"
+  ]
+ },
+ "crown": {
+  "file": "crown.glb",
+  "anims": [
+   "idle"
+  ],
+  "height": 1.011,
+  "width": 1.342,
+  "depth": 1.334,
+  "kind": "prop",
+  "kb": 72,
+  "tris": 3872,
+  "draws": 3,
+  "credit": "original, CC0",
+  "nodes": [
+   "crown"
+  ]
+ },
+ "egg_chicken": {
+  "file": "egg_chicken.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.876,
+  "width": 1.476,
+  "depth": 1.297,
+  "kind": "prop",
+  "kb": 210,
+  "tris": 7970,
+  "draws": 7,
+  "credit": "original, CC0"
+ },
+ "rotavirus": {
+  "file": "rotavirus.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 2.032,
+  "width": 2.162,
+  "depth": 1.217,
+  "kind": "microbe",
+  "kb": 393,
+  "tris": 15936,
+  "draws": 6,
+  "credit": "original, CC0"
+ },
+ "norovirus": {
+  "file": "norovirus.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.499,
+  "width": 2.22,
+  "depth": 1.341,
+  "kind": "microbe",
+  "kb": 273,
+  "tris": 9560,
+  "draws": 9,
+  "credit": "original, CC0"
+ },
+ "cdiff": {
+  "file": "cdiff.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 2.058,
+  "width": 1.886,
+  "depth": 1.376,
+  "kind": "microbe",
+  "kb": 327,
+  "tris": 10772,
+  "draws": 8,
+  "credit": "original, CC0"
+ },
+ "botulinum": {
+  "file": "botulinum.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.736,
+  "width": 1.123,
+  "depth": 1.438,
+  "kind": "microbe",
+  "kb": 302,
+  "tris": 10602,
+  "draws": 8,
+  "credit": "original, CC0"
+ },
+ "perfringens": {
+  "file": "perfringens.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.892,
+  "width": 1.936,
+  "depth": 1.457,
+  "kind": "microbe",
+  "kb": 324,
+  "tris": 10792,
+  "draws": 9,
+  "credit": "original, CC0"
+ },
+ "bcereus": {
+  "file": "bcereus.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.889,
+  "width": 1.473,
+  "depth": 1.085,
+  "kind": "microbe",
+  "kb": 291,
+  "tris": 10788,
+  "draws": 8,
+  "credit": "original, CC0"
+ },
+ "hpylori": {
+  "file": "hpylori.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 2.013,
+  "width": 1.851,
+  "depth": 1.62,
+  "kind": "microbe",
+  "kb": 410,
+  "tris": 13118,
+  "draws": 10,
+  "credit": "original, CC0"
+ },
+ "hav": {
+  "file": "hav.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.521,
+  "width": 1.914,
+  "depth": 1.255,
+  "kind": "microbe",
+  "kb": 257,
+  "tris": 8896,
+  "draws": 9,
+  "credit": "original, CC0"
+ },
+ "hbv": {
+  "file": "hbv.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.415,
+  "width": 2.166,
+  "depth": 1.802,
+  "kind": "microbe",
+  "kb": 322,
+  "tris": 11721,
+  "draws": 10,
+  "credit": "original, CC0"
+ },
+ "hcv": {
+  "file": "hcv.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.385,
+  "width": 2.019,
+  "depth": 1.341,
+  "kind": "microbe",
+  "kb": 326,
+  "tris": 12223,
+  "draws": 7,
+  "credit": "original, CC0"
+ },
+ "saureus": {
+  "file": "saureus.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.717,
+  "width": 2.077,
+  "depth": 1.638,
+  "kind": "microbe",
+  "kb": 427,
+  "tris": 14908,
+  "draws": 8,
+  "credit": "original, CC0"
+ },
+ "hdv": {
+  "file": "hdv.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.126,
+  "width": 1.639,
+  "depth": 1.318,
+  "kind": "microbe",
+  "kb": 287,
+  "tris": 10898,
+  "draws": 7,
+  "credit": "original, CC0"
+ },
+ "proteus": {
+  "file": "proteus.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 2.397,
+  "width": 2.149,
+  "depth": 2.149,
+  "kind": "microbe",
+  "kb": 487,
+  "tris": 15844,
+  "draws": 7,
+  "credit": "original, CC0"
+ },
+ "enterococcus": {
+  "file": "enterococcus.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.583,
+  "width": 2.102,
+  "depth": 1.429,
+  "kind": "microbe",
+  "kb": 293,
+  "tris": 9072,
+  "draws": 8,
+  "credit": "original, CC0"
+ },
+ "saprophyticus": {
+  "file": "saprophyticus.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.444,
+  "width": 2.007,
+  "depth": 1.632,
+  "kind": "microbe",
+  "kb": 435,
+  "tris": 16772,
+  "draws": 8,
+  "credit": "original, CC0"
+ },
+ "klebsiella": {
+  "file": "klebsiella.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.766,
+  "width": 1.698,
+  "depth": 1.381,
+  "kind": "microbe",
+  "kb": 300,
+  "tris": 10824,
+  "draws": 9,
+  "credit": "original, CC0"
+ },
+ "pseudomonas": {
+  "file": "pseudomonas.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 2.194,
+  "width": 1.505,
+  "depth": 1.694,
+  "kind": "microbe",
+  "kb": 365,
+  "tris": 12348,
+  "draws": 8,
+  "credit": "original, CC0"
+ },
+ "treponema": {
+  "file": "treponema.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 2.254,
+  "width": 0.928,
+  "depth": 0.771,
+  "kind": "microbe",
+  "kb": 290,
+  "tris": 10376,
+  "draws": 9,
+  "credit": "original, CC0"
+ },
+ "chlamydia": {
+  "file": "chlamydia.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.538,
+  "width": 1.583,
+  "depth": 1.532,
+  "kind": "microbe",
+  "kb": 363,
+  "tris": 12724,
+  "draws": 8,
+  "credit": "original, CC0"
+ },
+ "gonorrhoeae": {
+  "file": "gonorrhoeae.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.243,
+  "width": 2.261,
+  "depth": 1.342,
+  "kind": "microbe",
+  "kb": 304,
+  "tris": 10056,
+  "draws": 7,
+  "credit": "original, CC0"
+ },
+ "hiv": {
+  "file": "hiv.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.581,
+  "width": 1.93,
+  "depth": 1.422,
+  "kind": "microbe",
+  "kb": 463,
+  "tris": 20046,
+  "draws": 7,
+  "credit": "original, CC0"
+ },
+ "meningitidis": {
+  "file": "meningitidis.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.776,
+  "width": 2.256,
+  "depth": 1.249,
+  "kind": "microbe",
+  "kb": 335,
+  "tris": 12568,
+  "draws": 9,
+  "credit": "original, CC0"
+ },
+ "pneumococcus": {
+  "file": "pneumococcus.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 2.05,
+  "width": 1.546,
+  "depth": 1.378,
+  "kind": "microbe",
+  "kb": 303,
+  "tris": 10772,
+  "draws": 11,
+  "credit": "original, CC0"
+ },
+ "hinfluenzae": {
+  "file": "hinfluenzae.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.569,
+  "width": 1.633,
+  "depth": 1.154,
+  "kind": "microbe",
+  "kb": 312,
+  "tris": 11170,
+  "draws": 8,
+  "credit": "original, CC0"
+ },
+ "gbs": {
+  "file": "gbs.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.486,
+  "width": 2.89,
+  "depth": 1.433,
+  "kind": "microbe",
+  "kb": 301,
+  "tris": 10296,
+  "draws": 7,
+  "credit": "original, CC0"
+ },
+ "listeria": {
+  "file": "listeria.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.861,
+  "width": 1.822,
+  "depth": 1.751,
+  "kind": "microbe",
+  "kb": 372,
+  "tris": 14184,
+  "draws": 7,
+  "credit": "original, CC0"
+ },
+ "rabies": {
+  "file": "rabies.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.72,
+  "width": 1.993,
+  "depth": 1.396,
+  "kind": "microbe",
+  "kb": 407,
+  "tris": 16220,
+  "draws": 7,
+  "credit": "original, CC0"
+ },
+ "brucella": {
+  "file": "brucella.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.359,
+  "width": 1.847,
+  "depth": 1.18,
+  "kind": "microbe",
+  "kb": 308,
+  "tris": 10712,
+  "draws": 9,
+  "credit": "original, CC0"
+ },
+ "ypestis": {
+  "file": "ypestis.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 2.086,
+  "width": 1.61,
+  "depth": 1.266,
+  "kind": "microbe",
+  "kb": 314,
+  "tris": 11438,
+  "draws": 7,
+  "credit": "original, CC0"
+ },
+ "anthracis": {
+  "file": "anthracis.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.982,
+  "width": 1.526,
+  "depth": 1.065,
+  "kind": "microbe",
+  "kb": 312,
+  "tris": 11782,
+  "draws": 8,
+  "credit": "original, CC0"
+ },
+ "ebola": {
+  "file": "ebola.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 2.148,
+  "width": 1.923,
+  "depth": 0.948,
+  "kind": "microbe",
+  "kb": 358,
+  "tris": 14014,
+  "draws": 6,
+  "credit": "original, CC0"
+ },
+ "spyogenes": {
+  "file": "spyogenes.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.591,
+  "width": 3.307,
+  "depth": 1.443,
+  "kind": "microbe",
+  "kb": 338,
+  "tris": 11430,
+  "draws": 7,
+  "credit": "original, CC0"
+ },
+ "mtb": {
+  "file": "mtb.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 2.542,
+  "width": 1.236,
+  "depth": 0.945,
+  "kind": "microbe",
+  "kb": 348,
+  "tris": 13836,
+  "draws": 7,
+  "credit": "original, CC0"
+ },
+ "legionella": {
+  "file": "legionella.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 2.084,
+  "width": 1.617,
+  "depth": 1.559,
+  "kind": "microbe",
+  "kb": 349,
+  "tris": 11606,
+  "draws": 8,
+  "credit": "original, CC0"
+ },
+ "mycoplasma": {
+  "file": "mycoplasma.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.479,
+  "width": 1.923,
+  "depth": 1.201,
+  "kind": "microbe",
+  "kb": 282,
+  "tris": 9920,
+  "draws": 7,
+  "credit": "original, CC0"
+ },
+ "diphtheria": {
+  "file": "diphtheria.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.758,
+  "width": 2.021,
+  "depth": 1.327,
+  "kind": "microbe",
+  "kb": 313,
+  "tris": 11908,
+  "draws": 7,
+  "credit": "original, CC0"
+ },
+ "pertussis": {
+  "file": "pertussis.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.686,
+  "width": 1.998,
+  "depth": 1.554,
+  "kind": "microbe",
+  "kb": 285,
+  "tris": 9046,
+  "draws": 8,
+  "credit": "original, CC0"
+ },
+ "leprae": {
+  "file": "leprae.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.853,
+  "width": 1.693,
+  "depth": 1.263,
+  "kind": "microbe",
+  "kb": 327,
+  "tris": 12072,
+  "draws": 8,
+  "credit": "original, CC0"
+ },
+ "acnes": {
+  "file": "acnes.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.767,
+  "width": 1.599,
+  "depth": 1.6,
+  "kind": "microbe",
+  "kb": 313,
+  "tris": 11608,
+  "draws": 7,
+  "credit": "original, CC0"
+ },
+ "hpv": {
+  "file": "hpv.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.588,
+  "width": 2.036,
+  "depth": 1.385,
+  "kind": "microbe",
+  "kb": 304,
+  "tris": 10892,
+  "draws": 7,
+  "credit": "original, CC0"
+ },
+ "hsv": {
+  "file": "hsv.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.367,
+  "width": 1.878,
+  "depth": 1.332,
+  "kind": "microbe",
+  "kb": 312,
+  "tris": 12284,
+  "draws": 5,
+  "credit": "original, CC0"
+ },
+ "vzv": {
+  "file": "vzv.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.562,
+  "width": 1.833,
+  "depth": 1.234,
+  "kind": "microbe",
+  "kb": 363,
+  "tris": 13190,
+  "draws": 7,
+  "credit": "original, CC0"
+ },
+ "cmv": {
+  "file": "cmv.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.619,
+  "width": 1.342,
+  "depth": 1.342,
+  "kind": "microbe",
+  "kb": 264,
+  "tris": 10240,
+  "draws": 6,
+  "credit": "original, CC0"
+ },
+ "ebv": {
+  "file": "ebv.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.889,
+  "width": 1.912,
+  "depth": 1.326,
+  "kind": "microbe",
+  "kb": 407,
+  "tris": 14910,
+  "draws": 7,
+  "credit": "original, CC0"
+ },
+ "mumps": {
+  "file": "mumps.glb",
+  "anims": [
+   "idle",
+   "talk",
+   "attack",
+   "hurt",
+   "laugh",
+   "die",
+   "swim"
+  ],
+  "height": 1.587,
+  "width": 1.841,
+  "depth": 1.173,
+  "kind": "microbe",
+  "kb": 302,
+  "tris": 10920,
+  "draws": 5,
+  "credit": "original, CC0"
+ }
+}

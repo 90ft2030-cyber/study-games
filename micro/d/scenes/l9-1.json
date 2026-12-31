@@ -1,0 +1,218 @@
+{
+ "id": "l9-1",
+ "title": "الروضة والسفينة",
+ "set": "classroom",
+ "cast": [
+  "saud",
+  "noura",
+  "rotavirus",
+  "norovirus",
+  "dr"
+ ],
+ "lines": [
+  {
+   "w": "saud",
+   "ar": "اليوم أنا أبلة روضة! وش ممكن يصير يعني؟",
+   "en": "Today I am the nursery teacher! What could go wrong?",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "left"
+    ],
+    [
+     "saud",
+     "dance"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "أنا روتا! يعني عجلة. وأحب العربيات والبزران أقل من سنتين!",
+   "en": "I am Rota! It means wheel. I love prams and babies under two!",
+   "do": [
+    [
+     "rotavirus",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "low",
+     "rotavirus"
+    ],
+    [
+     "label",
+     "Rotavirus",
+     "dsRNA · naked · Reoviridae"
+    ],
+    [
+     "rotavirus",
+     "laugh"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "يدخل خلايا الأمعاء ويكسر الزغابات. ما فيه زغابات، ما فيه امتصاص. فالمويه تطلع كلها.",
+   "en": "It enters the intestinal cells and breaks the villi. No villi, no absorption, so all the water comes out.",
+   "do": [
+    [
+     "dr",
+     "enter",
+     "top"
+    ],
+    [
+     "prop",
+     "intestine_wall",
+     "break",
+     "dr"
+    ],
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ],
+    [
+     "label",
+     "Villous atrophy",
+     "No blood · No invasion"
+    ],
+    [
+     "fx",
+     "water"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "وله تطعيم بالفم: RotaTeq خلطة إنسان وبقرة، و Rotarix حي مضعّف.",
+   "en": "It has oral vaccines: RotaTeq, a human-bovine mix, and Rotarix, live attenuated.",
+   "do": [
+    [
+     "noura",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "label",
+     "RotaTeq = human + bovine   |   Rotarix = live attenuated",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "خلاص تركت الروضة. بروح رحلة بالسفينة، هواء وبحر وراحة!",
+   "en": "I quit the nursery. I am going on a cruise. Air, sea and rest!",
+   "do": [
+    [
+     "label",
+     ""
+    ],
+    [
+     "saud",
+     "run"
+    ],
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "light",
+     "sunset"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "أهلًا بالكابتن! أنا نورو. تكفيني ثمانطعشر حبة بس، وأمرّض السفينة كلها!",
+   "en": "Welcome, captain! I am Noro. Eighteen particles are enough to make the whole ship ill!",
+   "do": [
+    [
+     "norovirus",
+     "enter",
+     "right"
+    ],
+    [
+     "norovirus",
+     "multiply",
+     18
+    ],
+    [
+     "cam",
+     "low",
+     "norovirus"
+    ],
+    [
+     "label",
+     "Norovirus",
+     "≤ 18 particles · ssRNA · Caliciviridae"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "ثمانطعشر بس؟ أنا أكلت ثمانطعشر سمبوسة وما صار لي شي!",
+   "en": "Only eighteen? I ate eighteen pastries and nothing happened!",
+   "do": [
+    [
+     "saud",
+     "panic"
+    ],
+    [
+     "cam",
+     "shake",
+     "saud"
+    ],
+    [
+     "sfx",
+     "fart"
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "سفينة فيها كبار بالسن، كلهم يرجعون ويسهلون خلال يومين. مين؟",
+    "o": [
+     "Norovirus",
+     "Rotavirus",
+     "Clostridium difficile"
+    ],
+    "a": 0,
+    "why": "كبار + سفينة = Noro. ‏Rota للرضع، و C. difficile بعد مضاد."
+   }
+  },
+  {
+   "w": "noura",
+   "ar": "والمناعة ضده قصيرة، يعني ممكن يجيك مرتين. وما له تطعيم، بس سوائل.",
+   "en": "Immunity is short, so you can catch it twice. No vaccine, only fluids.",
+   "do": [
+    [
+     "noura",
+     "point"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "label",
+     "Short immunity → Reinfection",
+     ""
+    ]
+   ]
+  }
+ ]
+}

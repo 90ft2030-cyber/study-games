@@ -1,0 +1,197 @@
+{
+ "id": "l9-2",
+ "title": "المضاد اللي خرب البيت",
+ "set": "gut",
+ "cast": [
+  "saud",
+  "cdiff",
+  "dr",
+  "noura"
+ ],
+ "lines": [
+  {
+   "w": "saud",
+   "ar": "عندي زكام! عطوني مضاد! واثنين احتياط! وثالث للذكرى!",
+   "en": "I have a cold! Give me an antibiotic! Two spare! And a third as a souvenir!",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "left"
+    ],
+    [
+     "saud",
+     "hold",
+     "pill"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "المضاد الواسع يذبح الجيران الطيبين بالأمعاء. والبيت يصير فاضي.",
+   "en": "A broad antibiotic kills the good neighbours in your gut, and the house is left empty.",
+   "do": [
+    [
+     "dr",
+     "enter",
+     "right"
+    ],
+    [
+     "fx",
+     "explosion"
+    ],
+    [
+     "cam",
+     "shake",
+     "dr"
+    ],
+    [
+     "label",
+     "Clindamycin · Cephalosporins · Fluoroquinolones",
+     "Kill normal flora"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "بيت فاضي؟ وبدون جيران؟ يا سلام! أنا ديفيسيل، وبسكن للأبد!",
+   "en": "An empty house? No neighbours? Lovely! I am difficile, and I am moving in for good!",
+   "do": [
+    [
+     "cdiff",
+     "enter",
+     "left"
+    ],
+    [
+     "cdiff",
+     "laugh"
+    ],
+    [
+     "cam",
+     "low",
+     "cdiff"
+    ],
+    [
+     "label",
+     "Clostridium difficile",
+     "Gram + · Anaerobic · Spores"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "معي سلاحين: توكسين A يسهّلك، وتوكسين B يذبح خلايا القولون!",
+   "en": "I have two weapons: toxin A gives you diarrhoea, and toxin B kills colon cells!",
+   "do": [
+    [
+     "cdiff",
+     "attack"
+    ],
+    [
+     "fx",
+     "toxin"
+    ],
+    [
+     "light",
+     "red"
+    ],
+    [
+     "label",
+     "Toxin A = Diarrhea     Toxin B = Cytotoxic",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "يعني أخذت دوا عشان أتعالج... فمرضت أكثر؟",
+   "en": "So I took medicine to get well... and got worse?",
+   "do": [
+    [
+     "saud",
+     "sad"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ],
+    [
+     "light",
+     "normal"
+    ],
+    [
+     "label",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "هذي اسمها pseudomembranous colitis. إسهال بعد مضاد؟ فكّر فيه أول واحد.",
+   "en": "This is pseudomembranous colitis. Diarrhoea after an antibiotic? Think of it first.",
+   "do": [
+    [
+     "noura",
+     "enter",
+     "right"
+    ],
+    [
+     "noura",
+     "point"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "label",
+     "Pseudomembranous colitis",
+     "Diarrhea after antibiotics"
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "مريض بالمستشفى على clindamycin من أسبوع، جاه إسهال وغشا على القولون. وش العلاج؟",
+    "o": [
+     "Oral vancomycin or fidaxomicin",
+     "More clindamycin",
+     "Trivalent antitoxin"
+    ],
+    "a": 0,
+    "why": "oral vancomycin أو fidaxomicin، والبديل metronidazole. الـclindamycin هو اللي سببها!"
+   }
+  },
+  {
+   "w": "dr",
+   "ar": "وسبوراته ما يذبحها الحر ولا المعقم. فاغسل يدينك زين.",
+   "en": "Its spores survive heat and disinfectant, so wash your hands well.",
+   "do": [
+    [
+     "dr",
+     "point"
+    ],
+    [
+     "cdiff",
+     "die"
+    ],
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "label",
+     "Spores survive heat, acid, disinfectants",
+     ""
+    ]
+   ]
+  }
+ ]
+}

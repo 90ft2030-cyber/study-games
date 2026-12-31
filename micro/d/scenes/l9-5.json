@@ -1,0 +1,208 @@
+{
+ "id": "l9-5",
+ "title": "عزيمة فيروسات الكبد",
+ "set": "liver",
+ "cast": [
+  "hav",
+  "hbv",
+  "hcv",
+  "hdv",
+  "saud",
+  "noura",
+  "dr"
+ ],
+ "lines": [
+  {
+   "w": "dr",
+   "ar": "اليوم عزيمة بالكبد. والضيوف أربع، وكل واحد له طبع.",
+   "en": "Tonight there is a party in the liver. Four guests, each with a character.",
+   "do": [
+    [
+     "dr",
+     "enter",
+     "top"
+    ],
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "sfx",
+     "applause"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "أنا A! جيت مع الأكل، وأمشي بسرعة، وما أزمن.",
+   "en": "I am A! I came with the food, I leave quickly, and I never become chronic.",
+   "do": [
+    [
+     "hav",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "close",
+     "hav"
+    ],
+    [
+     "label",
+     "HAV : A = Ate",
+     "Fecal–oral · Naked · HAV IgM"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وأنا B! الملك! الوحيد اللي DNA. أجي مع الدم، ومن الأم، ومع الزواج.",
+   "en": "And I am B! The king! The only one with DNA. I come by blood, from the mother, and by sex.",
+   "do": [
+    [
+     "hbv",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "low",
+     "hbv"
+    ],
+    [
+     "label",
+     "HBV = the only DNA",
+     "Blood · Sexual · Mother to child"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "طيب مين اللي يكسر الكبد؟ B؟",
+   "en": "So who breaks the liver? B?",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "left"
+    ],
+    [
+     "saud",
+     "think"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ],
+    [
+     "label",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "لا! مناعتك أنت. خلايا T تهجم على خلايا الكبد المصابة. ولو مناعتك ضعيفة، يسكن بهدوء وتصير حامل للفيروس.",
+   "en": "No! Your own immunity. T cells attack the infected liver cells. If your immunity is weak, it lives quietly and you become a carrier.",
+   "do": [
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ],
+    [
+     "fx",
+     "lightning"
+    ],
+    [
+     "label",
+     "Cytotoxic T cells injure the liver",
+     "Weak immunity → silent carrier"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وأنا D. ما عندي جاكيت، فأسرق جاكيت B. بدونه أجلس بالبيت.",
+   "en": "And I am D. I have no jacket, so I steal B's. Without it I stay home.",
+   "do": [
+    [
+     "hdv",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "close",
+     "hdv"
+    ],
+    [
+     "label",
+     "HDV needs HBsAg",
+     "No B → No D"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وأنا C! أزمن ثمانين بالمية. بس لو جاني الدوا الجديد... أختفي.",
+   "en": "And I am C! Eighty percent become chronic. But if the new drugs come... I vanish.",
+   "do": [
+    [
+     "hcv",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "low",
+     "hcv"
+    ],
+    [
+     "label",
+     "HCV : C = Chronic 75–85%",
+     "No vaccine · DAAs cure > 95%"
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "ليش تطعيم B يحميك من D بعد؟",
+    "o": [
+     "D cannot infect without HBsAg",
+     "The vaccine contains D",
+     "D is a DNA virus"
+    ],
+    "a": 0,
+    "why": "D يحتاج جاكيت B. والسؤال نفسه مكتوب بالسلايد: why?"
+   }
+  },
+  {
+   "w": "noura",
+   "ar": "احفظها: A أكل، B دم و DNA، C مزمن وما له تطعيم، D طفيلي على B.",
+   "en": "Remember: A ate, B blood and DNA, C chronic with no vaccine, D depends on B.",
+   "do": [
+    [
+     "noura",
+     "enter",
+     "top"
+    ],
+    [
+     "noura",
+     "point"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "label",
+     "A Ate · B Blood · C Chronic · D Depends on B",
+     ""
+    ]
+   ]
+  }
+ ]
+}

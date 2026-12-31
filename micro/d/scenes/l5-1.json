@@ -1,0 +1,163 @@
+{
+ "id": "l5-1",
+ "title": "عيادة الحلق",
+ "set": "clinic",
+ "cast": [
+  "saud",
+  "spyogenes",
+  "ebv",
+  "mumps",
+  "noura",
+  "dr"
+ ],
+ "lines": [
+  {
+   "w": "saud",
+   "ar": "حلقي يحرقني! وصوتي صار زي الدجاجة!",
+   "en": "My throat burns! And I sound like a chicken!",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ],
+    [
+     "sfx",
+     "chicken"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "أغلب التهاب الحلق فيروسي. بس انتبه من ستربت بايوجينز، لأنه يترك هدايا.",
+   "en": "Most sore throats are viral. But watch out for Strep pyogenes, because it leaves gifts.",
+   "do": [
+    [
+     "dr",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "ثلاث هدايا مني! حمى قرمزية، وحمى روماتيزمية للقلب، والتهاب بالكلية!",
+   "en": "Three gifts from me! Scarlet fever, rheumatic fever for the heart, and inflammation of the kidney!",
+   "do": [
+    [
+     "spyogenes",
+     "enter",
+     "left"
+    ],
+    [
+     "spyogenes",
+     "laugh"
+    ],
+    [
+     "cam",
+     "low",
+     "spyogenes"
+    ],
+    [
+     "label",
+     "S. pyogenes",
+     "Scarlet fever · Rheumatic fever · Glomerulonephritis"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وأنا EBV، فيروس البوسة. مونو، وطحال كبير، ونوم طول اليوم.",
+   "en": "I am EBV, the kissing virus. Mono, a big spleen, and sleep all day.",
+   "do": [
+    [
+     "ebv",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "close",
+     "ebv"
+    ],
+    [
+     "label",
+     "EBV = Infectious mononucleosis",
+     "Saliva"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وأنا النكاف! خدود هامستر. وأحيانًا أنزل للخصية.",
+   "en": "And I am mumps! Hamster cheeks. Sometimes I go down to the testis.",
+   "do": [
+    [
+     "mumps",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "close",
+     "mumps"
+    ],
+    [
+     "label",
+     "Mumps = Parotitis · Orchitis · Pancreatitis",
+     ""
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "ولد جاه التهاب حلق، وبعد أسبوعين مفاصله توجعه وقلبه ملتهب. وش السبب؟",
+    "o": [
+     "S. pyogenes",
+     "EBV",
+     "Mumps virus"
+    ],
+    "a": 0,
+    "why": "Rheumatic fever بعد حلق بالستربت."
+   }
+  },
+  {
+   "w": "noura",
+   "ar": "احفظها: الستربت يلحس المفصل ويعض القلب.",
+   "en": "Remember: strep licks the joint and bites the heart.",
+   "do": [
+    [
+     "noura",
+     "enter",
+     "right"
+    ],
+    [
+     "prop",
+     "heart",
+     "break",
+     "noura"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "label",
+     "Licks the joint, bites the heart",
+     ""
+    ]
+   ]
+  }
+ ]
+}

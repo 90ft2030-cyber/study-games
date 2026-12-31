@@ -1,0 +1,158 @@
+{
+ "id": "l3-2",
+ "title": "صالون الفيروسات",
+ "set": "clinic",
+ "cast": [
+  "hpv",
+  "hsv",
+  "vzv",
+  "leprae",
+  "noura",
+  "saud",
+  "dr"
+ ],
+ "lines": [
+  {
+   "w": "noura",
+   "ar": "صالون الجلد! كل زبون يقول اسمه ومرضه، وبسرعة.",
+   "en": "The skin salon! Every customer says a name and a disease, quickly.",
+   "do": [
+    [
+     "noura",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "wide"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "أنا HPV. ثآليل، وسرطان عنق الرحم.",
+   "en": "I am HPV. Warts, and cervical cancer.",
+   "do": [
+    [
+     "hpv",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "close",
+     "hpv"
+    ],
+    [
+     "label",
+     "HPV = Warts + Cervical cancer",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وأنا HSV. بوسة باردة على الشفة، وأرجع لك مع التوتر.",
+   "en": "I am HSV. A cold kiss on the lip, and I return with stress.",
+   "do": [
+    [
+     "hsv",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "close",
+     "hsv"
+    ],
+    [
+     "label",
+     "HSV = Cold sores + Genital herpes",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وأنا VZV. أول مرة جدري مويه، وبعد سنين أرجع حزام ناري!",
+   "en": "I am VZV. First time chickenpox, and years later I come back as shingles!",
+   "do": [
+    [
+     "vzv",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "low",
+     "vzv"
+    ],
+    [
+     "label",
+     "VZV : V = Varicella   then   Z = Zoster",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "يعني ساكن فيني من الابتدائي وما دفع إيجار؟",
+   "en": "So it has lived in me since primary school without paying rent?",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "right"
+    ],
+    [
+     "saud",
+     "angry"
+    ],
+    [
+     "cam",
+     "shake",
+     "saud"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "والجذام من ميكوبكتيريوم ليبري. يحب البرودة، أقل من سبعة وثلاثين، فيروح للأطراف. وهذي جت بالميد.",
+   "en": "Leprosy comes from Mycobacterium leprae. It likes the cold, below thirty-seven, so it goes to the extremities. This came in the midterm.",
+   "do": [
+    [
+     "dr",
+     "enter",
+     "top"
+    ],
+    [
+     "leprae",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ],
+    [
+     "label",
+     "M. leprae = Leprosy",
+     "Grows best < 37°C"
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "شايب عليه حزام حبوب مؤلم بجهة وحدة من صدره. مين؟",
+    "o": [
+     "VZV",
+     "HSV",
+     "HPV"
+    ],
+    "a": 0,
+    "why": "Shingles = صحوة VZV."
+   }
+  }
+ ]
+}

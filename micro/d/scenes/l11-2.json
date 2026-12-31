@@ -1,0 +1,184 @@
+{
+ "id": "l11-2",
+ "title": "أصفر ولا شفاف؟",
+ "set": "lab",
+ "cast": [
+  "gonorrhoeae",
+  "chlamydia",
+  "noura",
+  "saud",
+  "dr"
+ ],
+ "lines": [
+  {
+   "w": "dr",
+   "ar": "اليوم أهم مقارنة بالمحاضرة. اثنين يسوون نفس الحرقان، والفرق بالتفاصيل.",
+   "en": "Today, the most important comparison of the lecture. Two that cause the same burning, but the details differ.",
+   "do": [
+    [
+     "dr",
+     "enter",
+     "top"
+    ],
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "label",
+     "Gonorrhea  VS  Chlamydia",
+     "⭐ الفروقات مهمة"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "أنا قونو! حبتين فاصوليا. وصديدي أصفر وكريمي، زي الكاسترد!",
+   "en": "I am Gono! Two beans. My discharge is yellow and creamy, like custard!",
+   "do": [
+    [
+     "gonorrhoeae",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "close",
+     "gonorrhoeae"
+    ],
+    [
+     "label",
+     "Gonorrhea",
+     "Gram − diplococci · Yellow, creamy, purulent"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "ليش قلت كاسترد؟ كنت أحبه!",
+   "en": "Why did you say custard? I used to like it!",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "right"
+    ],
+    [
+     "saud",
+     "sad"
+    ],
+    [
+     "cam",
+     "shake",
+     "saud"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وأنا كلاميديا. ما عندي بطارية، ما أصنع ATP، فأسكن داخل خليتك وأشحن منك.",
+   "en": "I am Chlamydia. I have no battery, I cannot make ATP, so I live inside your cell and charge from you.",
+   "do": [
+    [
+     "chlamydia",
+     "enter",
+     "right"
+    ],
+    [
+     "chlamydia",
+     "invade"
+    ],
+    [
+     "cam",
+     "low",
+     "chlamydia"
+    ],
+    [
+     "label",
+     "Chlamydia",
+     "Obligate intracellular · Nonpurulent"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "وله شكلين: EB يدخل، و RB يتكاثر. E يعني entry، و R يعني reproduce.",
+   "en": "It has two forms: EB enters, and RB replicates. E for entry, R for reproduce.",
+   "do": [
+    [
+     "noura",
+     "enter",
+     "left"
+    ],
+    [
+     "noura",
+     "point"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "label",
+     "EB = Entry (infectious)     RB = Reproduce",
+     ""
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "شاب معه حرقان وإفراز شفاف، وصبغة Gram ما طلعت شي. مين؟",
+    "o": [
+     "Chlamydia",
+     "Gonorrhea",
+     "Syphilis"
+    ],
+    "a": 0,
+    "why": "شفاف + ما يبان بالصبغة = Chlamydia. الأصفر الكريمي = Gonorrhea."
+   }
+  },
+  {
+   "w": "dr",
+   "ar": "والمولود: قونوريا تعمي بسرعة، ophthalmia neonatorum. وكلاميديا تسوي inclusion conjunctivitis، وممكن التهاب رئة.",
+   "en": "In the newborn, gonorrhea can blind quickly: ophthalmia neonatorum. Chlamydia gives inclusion conjunctivitis, and maybe pneumonia.",
+   "do": [
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ],
+    [
+     "label",
+     "Gonorrhea → Ophthalmia neonatorum (blindness)",
+     "Chlamydia → Inclusion conjunctivitis"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "وعلاج كلاميديا: doxycycline للكبار، و azithromycin للحامل والرضيع. وعلاج القونوريا مشطوب عليكم.",
+   "en": "For Chlamydia: doxycycline for adults, azithromycin for pregnant women and infants. Gonorrhea treatment is crossed out for you.",
+   "do": [
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "chlamydia",
+     "die"
+    ],
+    [
+     "gonorrhoeae",
+     "hurt"
+    ],
+    [
+     "label",
+     "Doxycycline = Adults     Azithromycin = Pregnant + Infants",
+     ""
+    ]
+   ]
+  }
+ ]
+}

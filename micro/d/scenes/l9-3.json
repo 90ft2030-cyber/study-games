@@ -1,0 +1,222 @@
+{
+ "id": "l9-3",
+ "title": "مطعم سعود للتسمم",
+ "set": "kitchen",
+ "cast": [
+  "saud",
+  "saureus",
+  "bcereus",
+  "botulinum",
+  "noura",
+  "dr"
+ ],
+ "lines": [
+  {
+   "w": "saud",
+   "ar": "مطعم سعود! الرز من أمس، والعسل للرضيع، والعلبة منفوخة، يعني فيها هواء مجاني!",
+   "en": "Saud's restaurant! Yesterday's rice, honey for the baby, and a swollen can, so free air!",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "left"
+    ],
+    [
+     "saud",
+     "hold",
+     "rice"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "انتبه: التسمم سم جاهز بالأكل، أعراضه من ساعة إلى ست. أما العدوى فبكتيريا حية، بعد نص يوم أو يومين.",
+   "en": "Careful: poisoning is a ready-made toxin, one to six hours. Infection is live bacteria, after twelve to forty-eight hours.",
+   "do": [
+    [
+     "dr",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ],
+    [
+     "label",
+     "Poisoning 1–6 h   |   Infection 12–48 h",
+     "سم جاهز · بكتيريا حية"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "أنا ستاف! أسرع واحد. ثلاث ساعات بس، وترجّع قدام الناس!",
+   "en": "I am Staph! The fastest. Three hours, and you vomit in front of everyone!",
+   "do": [
+    [
+     "saureus",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "low",
+     "saureus"
+    ],
+    [
+     "label",
+     "S. aureus",
+     "3–6 h · Heat-stable · Vomiting"
+    ],
+    [
+     "sfx",
+     "laugh"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وأنا سيريوس، صاحب الرز البايت. سخّنه على كيفك، سمّي ما يموت!",
+   "en": "And I am cereus, lord of leftover rice. Reheat it all you like, my toxin will not die!",
+   "do": [
+    [
+     "bcereus",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "close",
+     "bcereus"
+    ],
+    [
+     "label",
+     "B. cereus + Rice = Cereulide",
+     "Emetic · Heat-stable"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "يا ويلي... بطني يسوي ريمكس!",
+   "en": "Oh no... my stomach is making a remix!",
+   "do": [
+    [
+     "saud",
+     "panic"
+    ],
+    [
+     "cam",
+     "shake",
+     "saud"
+    ],
+    [
+     "sfx",
+     "fart"
+    ],
+    [
+     "label",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وأنا البوتولينوم. أقطع سلك العضلات، فتصير رخو زي الجلي.",
+   "en": "And I am botulinum. I cut the wire to your muscles, and you go soft like jelly.",
+   "do": [
+    [
+     "botulinum",
+     "enter",
+     "left"
+    ],
+    [
+     "light",
+     "dark"
+    ],
+    [
+     "cam",
+     "low",
+     "botulinum"
+    ],
+    [
+     "label",
+     "Botulinum toxin ✕ Acetylcholine",
+     "Flaccid paralysis"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "العسل ممنوع للرضيع، والعلبة المنفوخة ترميها. وعلاجه antitoxin بسرعة، لأنه يمسك السم الحر بس.",
+   "en": "No honey for babies, and throw away swollen cans. Give antitoxin fast, because it only catches free toxin.",
+   "do": [
+    [
+     "light",
+     "normal"
+    ],
+    [
+     "noura",
+     "enter",
+     "right"
+    ],
+    [
+     "noura",
+     "angry"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "label",
+     "Trivalent antitoxin → FREE toxin only",
+     ""
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "واحد أكل رز مقلي معاد تسخينه، ورجّع بعد ساعتين. مين؟",
+    "o": [
+     "Bacillus cereus",
+     "Salmonella",
+     "Clostridium botulinum"
+    ],
+    "a": 0,
+    "why": "رز + ترجيع سريع = B. cereus emetic. ‏Salmonella تحتاج 12 إلى 48 ساعة."
+   }
+  },
+  {
+   "w": "saud",
+   "ar": "خلاص، المطعم مقفل. وأنا بعد مقفل.",
+   "en": "Fine, the restaurant is closed. And so am I.",
+   "do": [
+    [
+     "saud",
+     "faint"
+    ],
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "sfx",
+     "drum"
+    ],
+    [
+     "label",
+     ""
+    ]
+   ]
+  }
+ ]
+}

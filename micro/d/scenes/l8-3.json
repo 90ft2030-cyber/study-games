@@ -1,0 +1,267 @@
+{
+ "id": "l8-3",
+ "title": "محاكمة EHEC و EIEC",
+ "set": "court",
+ "cast": [
+  "dr",
+  "noura",
+  "saud",
+  "ecoli",
+  "jad"
+ ],
+ "lines": [
+  {
+   "w": "dr",
+   "ar": "محكمة! المتهم الأول: EHEC. وش تقول عن نفسك؟",
+   "en": "Order! The first defendant: EHEC. What do you have to say?",
+   "do": [
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "sfx",
+     "drum"
+    ],
+    [
+     "ecoli",
+     "enter",
+     "left"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "أنا حرف H. يعني Hemorrhagic. وين ما أروح، يطلع دم!",
+   "en": "I am the letter H. Hemorrhagic. Wherever I go, there is blood!",
+   "do": [
+    [
+     "ecoli",
+     "laugh"
+    ],
+    [
+     "cam",
+     "low",
+     "ecoli"
+    ],
+    [
+     "light",
+     "red"
+    ],
+    [
+     "label",
+     "EHEC : H = Hemorrhagic, HUS, Hamburger",
+     ""
+    ],
+    [
+     "fx",
+     "blood"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "سلاحه اسمه Shiga-like toxin، ويسمونه verotoxin. يوقف مصنع البروتين، الـ 60S ribosome، فتموت الخلية.",
+   "en": "Its weapon is the Shiga-like toxin, also called verotoxin. It stops the protein factory, the 60S ribosome, and the cell dies.",
+   "do": [
+    [
+     "noura",
+     "point"
+    ],
+    [
+     "prop",
+     "ribosome60",
+     "break",
+     "noura"
+    ],
+    [
+     "cam",
+     "dolly",
+     "noura"
+    ],
+    [
+     "label",
+     "Shiga-like toxin ✕ 60S ribosome",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "jad",
+   "ar": "يعني سكر المصنع والعمال داخل؟ لا حول ولا قوة إلا بالله!",
+   "en": "So he shut the factory with the workers inside? Goodness me!",
+   "do": [
+    [
+     "jad",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "close",
+     "jad"
+    ],
+    [
+     "jad",
+     "faint"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "النتيجة: hemorrhagic colitis، إسهال دموي ومغص قوي. والسلالة O157:H7 تسوي أخطر شي: HUS.",
+   "en": "The result is hemorrhagic colitis: bloody diarrhoea and severe cramps. And strain O157:H7 causes the most dangerous thing: HUS.",
+   "do": [
+    [
+     "label",
+     "O157:H7 → HUS",
+     "Anemia · Thrombocytopenia · Renal failure"
+    ],
+    [
+     "cam",
+     "low",
+     "dr"
+    ],
+    [
+     "fx",
+     "lightning"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "HUS ثلاث مصايب: الدم ينقص، والصفائح تنقص، والكلية تطفي. واحفظها: H هيموقلوبين نازل، U يوريا طالعة، S صفائح نازلة.",
+   "en": "HUS is three disasters: blood drops, platelets drop, kidneys shut down. H for haemoglobin down, U for urea up, S for scarce platelets.",
+   "do": [
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "prop",
+     "kidney",
+     "break",
+     "noura"
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "طفل أكل همبرقر ني، جاه إسهال دموي، وبعدها أنيميا وصفائح نازلة وفشل كلوي. وش اللي صار داخل خلاياه؟",
+    "o": [
+     "Inactivation of the 60S ribosome",
+     "Rise of cAMP by adenylate cyclase",
+     "Neutralisation of gastric acid"
+    ],
+    "a": 0,
+    "why": "هذا EHEC O157:H7 مع HUS. سمه يوقف الـ60S. أما الـcAMP فهذي قصة LT والكوليرا."
+   }
+  },
+  {
+   "w": "dr",
+   "ar": "المتهم الثاني: EIEC. حرف I. وش تهمتك؟",
+   "en": "Second defendant: EIEC. The letter I. What is the charge?",
+   "do": [
+    [
+     "label",
+     ""
+    ],
+    [
+     "light",
+     "normal"
+    ],
+    [
+     "ecoli",
+     "hurt"
+    ],
+    [
+     "cam",
+     "wide"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "أنا... سرقت بلازميد من شيقيلا. والحين أعرف أقتحم الخلايا مثلها. I يعني Invade!",
+   "en": "I... stole a plasmid from Shigella. Now I can break into cells just like her. I is for Invade!",
+   "do": [
+    [
+     "ecoli",
+     "invade"
+    ],
+    [
+     "cam",
+     "close",
+     "ecoli"
+    ],
+    [
+     "label",
+     "EIEC : I = Invade",
+     "Plasmid shared with Shigella"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "يعني نقل الحل من شيقيلا وطلع نفس الدرجة!",
+   "en": "So he copied Shigella's homework and got the same grade!",
+   "do": [
+    [
+     "saud",
+     "laugh"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ],
+    [
+     "sfx",
+     "laugh"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "بالضبط. عشان كذا مرضه يشبه shigellosis: حرارة، ودم، وكريات بيضا بالبراز.",
+   "en": "Exactly. That is why the illness looks like shigellosis: fever, blood, and white cells in the stool.",
+   "do": [
+    [
+     "noura",
+     "clap"
+    ],
+    [
+     "label",
+     "Fever + Blood + WBCs in stool",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "الحكم: لا مضاد! سوائل بس. واللي معه HUS ممكن يحتاج غسيل كلى. رفعت الجلسة!",
+   "en": "The verdict: no antibiotics! Fluids only. A patient with HUS may need dialysis. Court adjourned!",
+   "do": [
+    [
+     "label",
+     "HUS → Dialysis may be required",
+     ""
+    ],
+    [
+     "cam",
+     "low",
+     "dr"
+    ],
+    [
+     "sfx",
+     "drum"
+    ],
+    [
+     "ecoli",
+     "die"
+    ]
+   ]
+  }
+ ]
+}

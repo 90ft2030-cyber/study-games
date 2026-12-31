@@ -1,0 +1,311 @@
+{
+ "id": "l8-5",
+ "title": "سالمونيلا والدجاجة",
+ "set": "farm",
+ "cast": [
+  "jad",
+  "saud",
+  "salmonella",
+  "noura",
+  "dr"
+ ],
+ "lines": [
+  {
+   "w": "jad",
+   "ar": "يا ولدي، البيض الني يقوي الركب! أنا أشربه من ستين سنة!",
+   "en": "Son, raw eggs strengthen the knees! I have been drinking them for sixty years!",
+   "do": [
+    [
+     "jad",
+     "enter",
+     "left"
+    ],
+    [
+     "jad",
+     "hold",
+     "egg_chicken"
+    ],
+    [
+     "cam",
+     "close",
+     "jad"
+    ],
+    [
+     "sfx",
+     "chicken"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وأنا ساكن بالبيضة من ستين سنة! أنا سالمونيلا!",
+   "en": "And I have been living in the egg for sixty years! I am Salmonella!",
+   "do": [
+    [
+     "salmonella",
+     "enter",
+     "top"
+    ],
+    [
+     "cam",
+     "low",
+     "salmonella"
+    ],
+    [
+     "salmonella",
+     "laugh"
+    ],
+    [
+     "fx",
+     "smoke"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "وش ذي الريحة؟! بيض خايس!",
+   "en": "What is that smell?! Rotten eggs!",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "right"
+    ],
+    [
+     "saud",
+     "panic"
+    ],
+    [
+     "cam",
+     "shake",
+     "saud"
+    ],
+    [
+     "sfx",
+     "fart"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "هذي ريحة H2S. احفظها: سالمونيلا، بيض خايس، H2S موجب. وما تاكل lactose. شيقيلا الاثنين عندها سالب.",
+   "en": "That is H2S. Remember: Salmonella, rotten egg, H2S positive, lactose negative. Shigella is negative for both.",
+   "do": [
+    [
+     "noura",
+     "enter",
+     "right"
+    ],
+    [
+     "label",
+     "Salmonella: Lactose −  ·  H2S +",
+     "Shigella: Lactose − · H2S −"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "عندنا نوعين. التيفوئيد: S. typhi و S. paratyphi، بالإنسان بس. وغير التيفوئيد: بالحيوان، والدجاج هو المخزن الأكبر.",
+   "en": "There are two kinds. Typhoidal: S. typhi and S. paratyphi, only in humans. Non-typhoidal: in animals, and chickens are the major reservoir.",
+   "do": [
+    [
+     "dr",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "label",
+     "Typhoidal = Human    Nontyphoidal = Animals (chicken)",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "أدخل من باب سري اسمه M cells، بنهاية الأمعاء الدقيقة، الـ terminal ileum. وبعدها... الدم!",
+   "en": "I use a secret door called M cells, at the end of the small intestine, the terminal ileum. And then... the blood!",
+   "do": [
+    [
+     "salmonella",
+     "invade"
+    ],
+    [
+     "cam",
+     "dolly",
+     "salmonella"
+    ],
+    [
+     "light",
+     "dark"
+    ],
+    [
+     "label",
+     "M cells → Terminal ileum → Blood",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "التيفوئيد: حرارة مستمرة، ومغص، وكبد وطحال متضخمين، وبقع وردية على البطن، rose spots.",
+   "en": "Typhoid: sustained fever, abdominal pain, big liver and spleen, and rose spots on the belly.",
+   "do": [
+    [
+     "light",
+     "normal"
+    ],
+    [
+     "label",
+     "Sustained fever + Hepatosplenomegaly + Rose spots",
+     "Typhoid fever"
+    ],
+    [
+     "cam",
+     "low",
+     "dr"
+    ]
+   ]
+  },
+  {
+   "w": "jad",
+   "ar": "أنا تعافيت من التيفوئيد من زمان، الحمد لله، صرت حصان!",
+   "en": "I recovered from typhoid long ago, thank God, I am strong as a horse!",
+   "do": [
+    [
+     "label",
+     ""
+    ],
+    [
+     "jad",
+     "dance"
+    ],
+    [
+     "cam",
+     "close",
+     "jad"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "هههه! أنا مستأجر عنده بالمرارة! شقة مفروشة، وكل يوم أطلع مع البراز وأعدي أهله!",
+   "en": "Ha ha! I am renting in his gallbladder! Fully furnished, and every day I go out with the stool and infect his family!",
+   "do": [
+    [
+     "prop",
+     "gallbladder",
+     "show",
+     "salmonella"
+    ],
+    [
+     "salmonella",
+     "laugh"
+    ],
+    [
+     "cam",
+     "close",
+     "salmonella"
+    ],
+    [
+     "label",
+     "Carrier state → Gallbladder",
+     "S. typhi"
+    ],
+    [
+     "sfx",
+     "laugh"
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "طباخ تعافى من التيفوئيد من سنة، بدون أعراض، بس كل اللي ياكلون من يده يمرضون. وين البكتيريا ساكنة؟",
+    "o": [
+     "Gallbladder",
+     "Terminal ileum M cells",
+     "Bone marrow of the femur"
+    ],
+    "a": 0,
+    "why": "Carrier state: ‏S. typhi تسكن المرارة بعد الشفاء. الـM cells هي باب الدخول مو السكن."
+   }
+  },
+  {
+   "w": "noura",
+   "ar": "وثلاث أسماء تفرق: S. typhi تيفوئيد. S. choleraesuis تسمم دم، sepsis. ومريض الـ sickle cell؟ خف على عظمه، osteomyelitis.",
+   "en": "Three names to split: S. typhi, typhoid. S. choleraesuis, sepsis. And the sickle cell patient? Worry about the bones: osteomyelitis.",
+   "do": [
+    [
+     "label",
+     "S. choleraesuis → Sepsis     Sickle cell → Osteomyelitis",
+     ""
+    ],
+    [
+     "noura",
+     "point"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "النزلة الخفيفة؟ لا مضاد، لأنه يطول فترة الحمل. المضاد بس إذا وصلت الدم.",
+   "en": "Mild gastroenteritis? No antibiotic, because it prolongs carriage. Antibiotics only if it is systemic or invasive.",
+   "do": [
+    [
+     "label",
+     "Mild → NO antibiotic (prolongs carriage)",
+     "Invasive → antibiotic by sensitivity"
+    ],
+    [
+     "cam",
+     "low",
+     "dr"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "جدي... نزّل البيضة. نزلها بشويش.",
+   "en": "Grandpa... put the egg down. Slowly.",
+   "do": [
+    [
+     "label",
+     ""
+    ],
+    [
+     "saud",
+     "point"
+    ],
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "jad",
+     "drop"
+    ],
+    [
+     "sfx",
+     "splash"
+    ],
+    [
+     "salmonella",
+     "die"
+    ]
+   ]
+  }
+ ]
+}

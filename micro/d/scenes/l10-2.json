@@ -1,0 +1,163 @@
+{
+ "id": "l10-2",
+ "title": "بروتيوس مقاول الحصوات",
+ "set": "kidneys",
+ "cast": [
+  "proteus",
+  "saud",
+  "dr",
+  "noura"
+ ],
+ "lines": [
+  {
+   "w": "germ",
+   "ar": "مؤسسة بروتيوس للمقاولات! نبني لك حصوة بالكلية، تسليم مفتاح!",
+   "en": "Proteus Contracting! We build you a kidney stone, turnkey!",
+   "do": [
+    [
+     "proteus",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "low",
+     "proteus"
+    ],
+    [
+     "label",
+     "Proteus mirabilis",
+     "Swarming · Non-lactose fermenter"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "كم السعر؟ وفيه ضمان؟",
+   "en": "How much? Is there a warranty?",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "right"
+    ],
+    [
+     "saud",
+     "think"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "عنده خلاط اسمه urease. يحول اليوريا إلى أمونيا، فيصير البول قلوي، والأملاح تترسب حصوة.",
+   "en": "His mixer is called urease. It turns urea into ammonia, the urine becomes alkaline, and salts settle into a stone.",
+   "do": [
+    [
+     "dr",
+     "enter",
+     "top"
+    ],
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ],
+    [
+     "label",
+     "Urease: Urea → NH₃ + CO₂ → pH ↑ → STONE",
+     "⭐ 100% in the exam"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "آآآه! الحصوة تتحرك! الحصوة تسوق!",
+   "en": "Aaah! The stone is moving! The stone is driving!",
+   "do": [
+    [
+     "saud",
+     "panic"
+    ],
+    [
+     "cam",
+     "shake",
+     "saud"
+    ],
+    [
+     "fx",
+     "sparks"
+    ],
+    [
+     "sfx",
+     "scratch"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "وما تعطيه nitrofurantoin، لأنه يطفي بالبول القلوي. فخ يحبه الدكتور.",
+   "en": "And do not give nitrofurantoin, because it stops working in alkaline urine. A trap the doctor loves.",
+   "do": [
+    [
+     "noura",
+     "enter",
+     "left"
+    ],
+    [
+     "noura",
+     "point"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "label",
+     "Nitrofurantoin ✕ Proteus",
+     "Inactive in alkaline urine"
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "بكتيريا swarming وما تخمر lactose، والمريض معه حصوة. وش الإنزيم؟",
+    "o": [
+     "Urease",
+     "Coagulase",
+     "Hemolysin"
+    ],
+    "a": 0,
+    "why": "Proteus ← urease ← حصوة. مية بالمية بالاختبار."
+   }
+  },
+  {
+   "w": "germ",
+   "ar": "خلاص، المشروع انتهى. وصلتكم الفاتورة!",
+   "en": "Done, the project is finished. Here is your bill!",
+   "do": [
+    [
+     "proteus",
+     "laugh"
+    ],
+    [
+     "saud",
+     "faint"
+    ],
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "label",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "id": "l8-4",
+ "title": "شيقيلا: القصير القوي",
+ "set": "bathroom",
+ "cast": [
+  "saud",
+  "shigella",
+  "noura",
+  "dr"
+ ],
+ "lines": [
+  {
+   "w": "germ",
+   "ar": "أنا شيقيلا! ما أتحرك، وما عندي كبسولة، وما آكل lactose، وما أطلع H2S. بس لا تستهين فيني!",
+   "en": "I am Shigella! I do not move, I have no capsule, I do not ferment lactose, I make no H2S. But do not underestimate me!",
+   "do": [
+    [
+     "shigella",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "low",
+     "shigella"
+    ],
+    [
+     "label",
+     "Shigella: NO motility · NO lactose · NO H2S · NO capsule",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "هههه! ما عنده ولا شي! هذا مفلس!",
+   "en": "Ha! He has nothing! He is broke!",
+   "do": [
+    [
+     "saud",
+     "laugh"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ],
+    [
+     "sfx",
+     "laugh"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "أحتاج عشرة من ربعي بس. عشرة! وتشوف وش بيصير لك.",
+   "en": "I only need ten of my friends. Ten! Then see what happens to you.",
+   "do": [
+    [
+     "shigella",
+     "multiply",
+     10
+    ],
+    [
+     "cam",
+     "dolly",
+     "shigella"
+    ],
+    [
+     "light",
+     "dark"
+    ],
+    [
+     "label",
+     "Infectious dose: only 10 – 100 cells",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "وهذا اللي يخوف. الكوليرا تحتاج عشرة مليارات، وشيقيلا يكفيها عشرة. يعني مصافحة يد وحدة وانتهيت.",
+   "en": "That is the scary part. Cholera needs ten billion, Shigella needs just ten. One handshake and you are done.",
+   "do": [
+    [
+     "noura",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "label",
+     "Shigella 10¹–10²    Cholera 10¹⁰",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "أنا توني طالع من الحمام وما غسلت...",
+   "en": "I just left the bathroom and I did not wash...",
+   "do": [
+    [
+     "label",
+     ""
+    ],
+    [
+     "saud",
+     "sad"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ],
+    [
+     "sfx",
+     "scratch"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "ابعد عني. ابعد!",
+   "en": "Get away from me. Away!",
+   "do": [
+    [
+     "noura",
+     "angry"
+    ],
+    [
+     "cam",
+     "shake",
+     "noura"
+    ],
+    [
+     "noura",
+     "run"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "ينتقل من البراز للفم، fecal-oral، بالمويه الملوثة واليدين. وما يعيش إلا بالإنسان، only human host.",
+   "en": "It goes from stool to mouth, fecal-oral, by dirty water and hands. And it lives only in humans.",
+   "do": [
+    [
+     "dr",
+     "enter",
+     "top"
+    ],
+    [
+     "label",
+     "Fecal–oral · Human host ONLY",
+     ""
+    ],
+    [
+     "cam",
+     "wide"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "سمه Shiga toxin: قطعة A وحدة وخمس قطع B. الـ B تعني Bind، تمسك الباب. والـ A تعني Active، تدخل وتوقف الـ 60S.",
+   "en": "Its Shiga toxin has one A and five B units. B is for Bind, it holds the door. A is for Active, it enters and stops the 60S.",
+   "do": [
+    [
+     "prop",
+     "toxin_ab5",
+     "spin",
+     "dr"
+    ],
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ],
+    [
+     "label",
+     "B = Bind    A = Active → ✕ 60S",
+     "AB5 toxin"
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "لو سوينا دواء يمنع الـ B subunit بس، وش اللي بيصير؟",
+    "o": [
+     "The toxin cannot bind, so A never enters",
+     "The 60S ribosome is still inactivated",
+     "The bacteria lose their flagella"
+    ],
+    "a": 0,
+    "why": "B تمسك وتدخّل A. بدونها الـA يبقى برا وما يوصل للـ60S. وشيقيلا أصلًا ما عندها flagella."
+   }
+  },
+  {
+   "w": "dr",
+   "ar": "يبدأ بعد يوم إلى أربعة أيام: مغص وحرارة وإسهال مويه، ثم ينقلب دم وصديد ومخاط. وبالمنظار تشوف قرح سطحية.",
+   "en": "After one to four days: pain, fever, watery diarrhoea, then blood, pus and mucus. Colonoscopy shows shallow ulcers.",
+   "do": [
+    [
+     "label",
+     "Watery → then Bloody + Pus + Mucus",
+     "Incubation 1–4 days · Shallow ulcers"
+    ],
+    [
+     "light",
+     "red"
+    ],
+    [
+     "cam",
+     "over",
+     "dr"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "والعلاج سوائل. المضاد للحالات الشديدة بس، وبعد susceptibility test لأنها عنيدة، MDR.",
+   "en": "Treat with fluids. Antibiotics only for severe cases, and after a susceptibility test, because it is multidrug resistant.",
+   "do": [
+    [
+     "light",
+     "normal"
+    ],
+    [
+     "noura",
+     "point"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "label",
+     "Severe only + Susceptibility test (MDR)",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "خلاص، بغسل يديني لين يطلع العظم!",
+   "en": "That is it, I will wash my hands down to the bone!",
+   "do": [
+    [
+     "label",
+     ""
+    ],
+    [
+     "saud",
+     "run"
+    ],
+    [
+     "fx",
+     "bubbles"
+    ],
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "sfx",
+     "splash"
+    ]
+   ]
+  }
+ ]
+}

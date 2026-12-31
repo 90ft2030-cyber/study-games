@@ -1,0 +1,182 @@
+{
+ "id": "l10-3",
+ "title": "القسطرة وبطانية البكتيريا",
+ "set": "hospital",
+ "cast": [
+  "enterococcus",
+  "saprophyticus",
+  "saud",
+  "dr",
+  "noura"
+ ],
+ "lines": [
+  {
+   "w": "dr",
+   "ar": "القسطرة باب مفتوح للمثانة. وبعد يومين تتكون عليها بطانية اسمها biofilm.",
+   "en": "A catheter is an open door to the bladder. After two days a blanket forms on it, called biofilm.",
+   "do": [
+    [
+     "dr",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ],
+    [
+     "label",
+     "Catheter ≥ 2 days → BIOFILM",
+     "⭐ Important"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "دافية البطانية! والمضاد ما يوصلنا. وكل يوم زيادة، فرصتنا أكبر!",
+   "en": "So warm under the blanket! Antibiotics cannot reach us. Every extra day, our chances grow!",
+   "do": [
+    [
+     "enterococcus",
+     "enter",
+     "left"
+    ],
+    [
+     "enterococcus",
+     "multiply",
+     8
+    ],
+    [
+     "cam",
+     "low",
+     "enterococcus"
+    ],
+    [
+     "label",
+     "+3–10% risk every day",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "أنا إنتيروكوكس. أعيش بالملح، وأعيش بالمرارة، وما أسمع كلام أحد.",
+   "en": "I am Enterococcus. I live in salt, I live in bile, and I listen to nobody.",
+   "do": [
+    [
+     "cam",
+     "close",
+     "enterococcus"
+    ],
+    [
+     "label",
+     "Enterococcus",
+     "6.5% NaCl · 40% bile · Nosocomial"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "طيب نجيب له فانكومايسين! هذا الكبير!",
+   "en": "Then bring vancomycin! The big one!",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "left"
+    ],
+    [
+     "saud",
+     "hold",
+     "syringe"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "فانكومايسين؟ هههه! معي جين vanA. جرب غيره!",
+   "en": "Vancomycin? Ha ha! I carry the vanA gene. Try something else!",
+   "do": [
+    [
+     "enterococcus",
+     "laugh"
+    ],
+    [
+     "fx",
+     "sparks"
+    ],
+    [
+     "label",
+     "vanA → VRE",
+     "Vancomycin-Resistant Enterococcus"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "وعندنا وحدة ثانية: سابروفيتيكس. تصيب البنات الشابات، وهي الثانية بعد إي كولاي بالمجتمع.",
+   "en": "And another one: saprophyticus. It affects young women, second after E. coli in the community.",
+   "do": [
+    [
+     "noura",
+     "enter",
+     "right"
+    ],
+    [
+     "saprophyticus",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "label",
+     "S. saprophyticus",
+     "Coagulase − · Young women · 2nd in community"
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "ليش المضاد ما ينفع مع مريض عليه قسطرة من أسبوع؟",
+    "o": [
+     "Biofilm shields the bacteria",
+     "The urine is sterile",
+     "The kidney destroys the drug"
+    ],
+    "a": 0,
+    "why": "الـbiofilm بطانية. الحل: شل القسطرة إذا تقدر."
+   }
+  },
+  {
+   "w": "dr",
+   "ar": "فالعلاج يبدأ بيدك: شل القسطرة. وcystitis ثلاث أو خمس أيام، والكلية من عشرة لأربعطعش.",
+   "en": "So treatment starts with your hand: remove the catheter. Cystitis takes three or five days, the kidney ten to fourteen.",
+   "do": [
+    [
+     "cam",
+     "low",
+     "dr"
+    ],
+    [
+     "enterococcus",
+     "die"
+    ],
+    [
+     "label",
+     "Cystitis 3 or 5 days   |   Pyelonephritis 10–14 days",
+     ""
+    ]
+   ]
+  }
+ ]
+}

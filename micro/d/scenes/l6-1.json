@@ -1,0 +1,166 @@
+{
+ "id": "l6-1",
+ "title": "متحف الكحات",
+ "set": "stage",
+ "cast": [
+  "narr",
+  "diphtheria",
+  "pertussis",
+  "mtb",
+  "saud",
+  "noura"
+ ],
+ "lines": [
+  {
+   "w": "narr",
+   "ar": "أهلًا بكم بمتحف الكحات! كل كحة لها صاحب!",
+   "en": "Welcome to the museum of coughs! Every cough has an owner!",
+   "do": [
+    [
+     "light",
+     "spot"
+    ],
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "sfx",
+     "applause"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "أنا دفتيريا! أفرش لك سجادة رمادية بالحلق، وممكن أوقف قلبك.",
+   "en": "I am diphtheria! I roll out a gray carpet in your throat, and I may stop your heart.",
+   "do": [
+    [
+     "diphtheria",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "low",
+     "diphtheria"
+    ],
+    [
+     "label",
+     "C. diphtheriae = Diphtheria",
+     "Gray pseudomembrane · Myocarditis · Neuritis"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وأنا بيرتوسس! كح كح كح كح... ووووب!",
+   "en": "And I am pertussis! Cough cough cough cough... whoop!",
+   "do": [
+    [
+     "pertussis",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "shake",
+     "pertussis"
+    ],
+    [
+     "label",
+     "B. pertussis = Whooping cough",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "كح كح... لا لا، هذا بس غبار المتحف!",
+   "en": "Cough cough... no no, that is just museum dust!",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "left"
+    ],
+    [
+     "saud",
+     "panic"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وأنا السل، الصبور. أسكن سنين، وأكسر الظهر. Pott disease.",
+   "en": "And I am TB, the patient one. I stay for years and break the back. Pott disease.",
+   "do": [
+    [
+     "mtb",
+     "enter",
+     "left"
+    ],
+    [
+     "light",
+     "dark"
+    ],
+    [
+     "cam",
+     "low",
+     "mtb"
+    ],
+    [
+     "label",
+     "M. tuberculosis = TB",
+     "Spine = Pott disease"
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "طفل بحلقه غشا رمادي، وبعدها قلبه تلخبط. مين؟",
+    "o": [
+     "C. diphtheriae",
+     "B. pertussis",
+     "M. tuberculosis"
+    ],
+    "a": 0,
+    "why": "غشا رمادي + myocarditis = diphtheria."
+   }
+  },
+  {
+   "w": "noura",
+   "ar": "سعود، المتحف بيقفل. وأنت المعروض الجديد.",
+   "en": "Saud, the museum is closing. And you are the new exhibit.",
+   "do": [
+    [
+     "light",
+     "normal"
+    ],
+    [
+     "noura",
+     "enter",
+     "right"
+    ],
+    [
+     "noura",
+     "laugh"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "label",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "id": "l13-1",
+ "title": "مزرعة المصايب",
+ "set": "farm",
+ "cast": [
+  "saud",
+  "brucella",
+  "ypestis",
+  "anthracis",
+  "ebola",
+  "jad",
+  "dr"
+ ],
+ "lines": [
+  {
+   "w": "jad",
+   "ar": "هلا بولدي! ذق حليب الماعز، توه طازج، وما غليناه!",
+   "en": "Welcome, son! Taste the goat milk, fresh and never boiled!",
+   "do": [
+    [
+     "jad",
+     "enter",
+     "left"
+    ],
+    [
+     "jad",
+     "hold",
+     "milk"
+    ],
+    [
+     "cam",
+     "close",
+     "jad"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وأنا مع الحليب! بروسيلا. حرارة تطلع بالليل، وتنزل الصبح، زي الموج.",
+   "en": "And I come with the milk! Brucella. Fever that rises at night and falls by morning, like a wave.",
+   "do": [
+    [
+     "brucella",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "low",
+     "brucella"
+    ],
+    [
+     "label",
+     "Brucella = Undulant fever",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وأنا يرسينيا، راكب برغوث، والبرغوث راكب فار. الطاعون!",
+   "en": "I am Yersinia, riding a flea, and the flea rides a rat. The plague!",
+   "do": [
+    [
+     "ypestis",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "low",
+     "ypestis"
+    ],
+    [
+     "label",
+     "Yersinia pestis = Plague",
+     "Pest = flea"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "يا جدي مزرعتك هذي ولا فيلم رعب؟",
+   "en": "Grandpa, is this your farm or a horror film?",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "right"
+    ],
+    [
+     "saud",
+     "panic"
+    ],
+    [
+     "cam",
+     "shake",
+     "saud"
+    ],
+    [
+     "label",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وأنا أنثراكس. بالصوف والجلود، وأترك قرحة سودا زي الفحم. وأنا سلاح بيولوجي!",
+   "en": "I am anthrax. In wool and hides, and I leave an ulcer black as coal. I am a biological weapon!",
+   "do": [
+    [
+     "anthracis",
+     "enter",
+     "right"
+    ],
+    [
+     "light",
+     "red"
+    ],
+    [
+     "cam",
+     "low",
+     "anthracis"
+    ],
+    [
+     "label",
+     "Bacillus anthracis = Anthrax",
+     "☣ Biological weapon · Black eschar"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وأنا إيبولا، من الخفاش. فيروس، ونزيف.",
+   "en": "And I am Ebola, from the bat. A virus, and bleeding.",
+   "do": [
+    [
+     "ebola",
+     "enter",
+     "left"
+    ],
+    [
+     "light",
+     "dark"
+    ],
+    [
+     "cam",
+     "low",
+     "ebola"
+    ],
+    [
+     "label",
+     "Ebola = Hemorrhagic fever",
+     ""
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "عامل صوف طلعت له قرحة سودا ما توجع. مين؟",
+    "o": [
+     "Bacillus anthracis",
+     "Brucella",
+     "Yersinia pestis"
+    ],
+    "a": 0,
+    "why": "صوف + قرحة سودا = Anthrax."
+   }
+  },
+  {
+   "w": "dr",
+   "ar": "المطلوب منك بس المسبب ومرضه. أربعة، وخلصت المحاضرة.",
+   "en": "All you need is the organism and its disease. Four, and the lecture is done.",
+   "do": [
+    [
+     "light",
+     "normal"
+    ],
+    [
+     "dr",
+     "enter",
+     "top"
+    ],
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "label",
+     "Brucella → Undulant · Yersinia → Plague",
+     "B. anthracis → Anthrax · Ebola → Hemorrhagic"
+    ]
+   ]
+  },
+  {
+   "w": "jad",
+   "ar": "اشرب شاي يا ولدي. الشاي مغلي.",
+   "en": "Drink tea, son. The tea is boiled.",
+   "do": [
+    [
+     "jad",
+     "laugh"
+    ],
+    [
+     "cam",
+     "close",
+     "jad"
+    ],
+    [
+     "sfx",
+     "laugh"
+    ],
+    [
+     "label",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "id": "l3-1",
+ "title": "عمارة الجلد",
+ "set": "street",
+ "cast": [
+  "dr",
+  "saureus",
+  "spyogenes",
+  "perfringens",
+  "saud"
+ ],
+ "lines": [
+  {
+   "w": "dr",
+   "ar": "الجلد عمارة. كل دور له مرض. الدور الأول epidermis، ومرضه impetigo.",
+   "en": "Skin is a building. Every floor has a disease. First floor, epidermis: impetigo.",
+   "do": [
+    [
+     "dr",
+     "enter",
+     "top"
+    ],
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ],
+    [
+     "label",
+     "Epidermis = Impetigo",
+     "S. aureus + S. pyogenes"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "الدور الثاني لي! أنا ستربت بايوجينز، ومرضي erysipelas، أحمر ونار!",
+   "en": "The second floor is mine! I am Strep pyogenes, my disease is erysipelas, red and burning!",
+   "do": [
+    [
+     "spyogenes",
+     "enter",
+     "left"
+    ],
+    [
+     "fx",
+     "fire"
+    ],
+    [
+     "cam",
+     "low",
+     "spyogenes"
+    ],
+    [
+     "label",
+     "Dermis = Erysipelas",
+     "S. pyogenes ONLY"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وأنا ستاف أوريوس، ملك الصديد! دمامل، وخراج، وجلد يتقشر!",
+   "en": "And I am Staph aureus, king of pus! Boils, abscesses, and peeling skin!",
+   "do": [
+    [
+     "saureus",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "close",
+     "saureus"
+    ],
+    [
+     "label",
+     "S. aureus",
+     "Abscess · Furuncle · Carbuncle · Scalded skin · TSS"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "الدهون: cellulitis. والدور اللي تحت fascia، وفيه أخطرها: necrotising fasciitis.",
+   "en": "The fat: cellulitis. Below it the fascia, with the most dangerous: necrotising fasciitis.",
+   "do": [
+    [
+     "light",
+     "red"
+    ],
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ],
+    [
+     "label",
+     "Fat = Cellulitis     Fascia = Necrotising fasciitis",
+     "S. pyogenes ± anaerobes"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وبالقبو أنا، بيرفرنجنز! أنفخ العضل غاز، ويطقطق تحت يدك!",
+   "en": "And in the basement, me, perfringens! I fill the muscle with gas, and it crackles under your hand!",
+   "do": [
+    [
+     "perfringens",
+     "enter",
+     "left"
+    ],
+    [
+     "fx",
+     "bubbles"
+    ],
+    [
+     "cam",
+     "low",
+     "perfringens"
+    ],
+    [
+     "label",
+     "C. perfringens = Gas gangrene",
+     "Crepitus"
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "مين المسبب الوحيد للـ erysipelas؟",
+    "o": [
+     "S. pyogenes",
+     "S. aureus",
+     "C. perfringens"
+    ],
+    "a": 0,
+    "why": "erysipelas حصري لـ S. pyogenes."
+   }
+  },
+  {
+   "w": "saud",
+   "ar": "خلاص، بأجر شقة بعمارة ثانية.",
+   "en": "That is it, I am renting in another building.",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "right"
+    ],
+    [
+     "saud",
+     "run"
+    ],
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "light",
+     "normal"
+    ],
+    [
+     "label",
+     ""
+    ]
+   ]
+  }
+ ]
+}

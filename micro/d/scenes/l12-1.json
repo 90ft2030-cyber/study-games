@@ -1,0 +1,189 @@
+{
+ "id": "l12-1",
+ "title": "حصان طروادة",
+ "set": "bloodstream",
+ "cast": [
+  "meningitidis",
+  "dr",
+  "noura",
+  "saud"
+ ],
+ "lines": [
+  {
+   "w": "germ",
+   "ar": "أنا مننجوكوكس. فنجالين قهوة ملاصقين، ولابس كبسولة. وناوي على المخ!",
+   "en": "I am the meningococcus. Two coffee cups side by side, wearing a capsule. And I am after the brain!",
+   "do": [
+    [
+     "meningitidis",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "low",
+     "meningitidis"
+    ],
+    [
+     "label",
+     "Neisseria meningitidis",
+     "Gram − diplococcus · Capsule · A, B, C"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "أول محطة: غشاء الأنف. يتخبى داخل خلية مناعية، زي حصان طروادة.",
+   "en": "First stop: the nasal mucosa. It hides inside an immune cell, like the Trojan horse.",
+   "do": [
+    [
+     "dr",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ],
+    [
+     "label",
+     "1 MUCOSA : Trojan Horse",
+     "Inside a phagocyte"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "يا حارس! وش داخل الحصان؟ ولا شي؟ تفضل ادخل!",
+   "en": "Guard! What is inside the horse? Nothing? Please come in!",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "left"
+    ],
+    [
+     "saud",
+     "wave"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ],
+    [
+     "sfx",
+     "boing"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "المحطة الثانية: الدم. الكبسولة تحميه، ثم يرمي LOS بكميات. وهذي مهمة بالاختبار.",
+   "en": "Second stop: the blood. The capsule protects it, then it releases masses of LOS. This is important for the exam.",
+   "do": [
+    [
+     "light",
+     "red"
+    ],
+    [
+     "cam",
+     "low",
+     "dr"
+    ],
+    [
+     "meningitidis",
+     "attack"
+    ],
+    [
+     "fx",
+     "toxin"
+    ],
+    [
+     "label",
+     "2 BLOOD : Capsule + LOS",
+     "⭐ Important in the exam"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "فتصير جلطات وتسريب بأوعية الجلد، ويطلع طفح بنفسجي. petechial rash.",
+   "en": "That causes clots and leaks in skin vessels, and a purple rash appears. The petechial rash.",
+   "do": [
+    [
+     "noura",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "label",
+     "Petechial rash",
+     "Clotting + blood leakage"
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "طالب حرارته عالية، ومفاصله توجعه، وعلى رجوله نقط بنفسجية. رقبته للحين لينة. وين البكتيريا؟",
+    "o": [
+     "In the bloodstream",
+     "In the CSF only",
+     "In the stomach"
+    ],
+    "a": 0,
+    "why": "مرحلة الدم قبل المخ: حرارة + مفاصل + petechial rash."
+   }
+  },
+  {
+   "w": "dr",
+   "ar": "المحطة الثالثة: يعبر حاجز المخ. رقبة قاسية، وما يتحمل النور. والعلاج ceftriaxone بسرعة.",
+   "en": "Third stop: it crosses the brain barrier. Stiff neck, and light hurts. Treat fast with ceftriaxone.",
+   "do": [
+    [
+     "light",
+     "normal"
+    ],
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ],
+    [
+     "label",
+     "3 BBB : Stiff neck + Photophobia",
+     "Ceftriaxone"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "المرة الجاية بفتش الحصان.",
+   "en": "Next time I will search the horse.",
+   "do": [
+    [
+     "saud",
+     "sad"
+    ],
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "label",
+     ""
+    ],
+    [
+     "sfx",
+     "drum"
+    ]
+   ]
+  }
+ ]
+}

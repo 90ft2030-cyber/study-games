@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>جزر الدوائية</title>
+<meta name="claude:search" content="A 3D study game for Medicinal Chemistry 1 in Saudi Arabic. Every chapter is an island in a living ocean; the player practises drawing drug metabolism schemes, reads summaries and memory links, and answers exam questions. Also known as med chem 1 quiz game, metabolism, phase I.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07343d">
+<link rel="stylesheet" href="css/ui.css">
+<script>
+/* blob store: model textures are read back with fetch(blob:...), which the viewer's frame may block, so answer those from memory */
+{ const B = new Map, make = URL.createObjectURL.bind(URL), drop = URL.revokeObjectURL.bind(URL), get = window.fetch.bind(window);
+  URL.createObjectURL = b => { const u = make(b); B.set(u, b); return u; }; URL.revokeObjectURL = u => { B.delete(u); drop(u); };
+  window.fetch = (r, o) => { const b = B.get(typeof r === 'string' ? r : r?.url); return b ? Promise.resolve(new Response(b)) : get(r, o); }; }
+</script>
+<script>
+/* older phones: fill in the few newer functions the game uses, and say so if it still cannot start */
+(function () {
+  function at(n) { n = Math.trunc(n) || 0; if (n < 0) n += this.length; return this[n]; }
+  [Array, String, Uint8Array, Float32Array].forEach(function (C) { if (!C.prototype.at) Object.defineProperty(C.prototype, 'at', { value: at, configurable: true, writable: true }); });
+  if (!Object.hasOwn) Object.hasOwn = function (o, k) { return Object.prototype.hasOwnProperty.call(o, k); };
+  if (window.crypto && !crypto.randomUUID) crypto.randomUUID = function () { var b = crypto.getRandomValues(new Uint8Array(16)), s = ''; for (var i = 0; i < 16; i++) s += (b[i] + 256).toString(16).slice(1); return s.slice(0, 8) + '-' + s.slice(8, 12) + '-4' + s.slice(13, 16) + '-a' + s.slice(17, 20) + '-' + s.slice(20); };
+  var P = window.CanvasRenderingContext2D && CanvasRenderingContext2D.prototype;
+  if (P && !P.roundRect) P.roundRect = function (x, y, w, h, r) { r = Math.min(Array.isArray(r) ? r[0] : r || 0, w / 2, h / 2); this.moveTo(x + r, y); this.arcTo(x + w, y, x + w, y + h, r); this.arcTo(x + w, y + h, x, y + h, r); this.arcTo(x, y + h, x, y, r); this.arcTo(x, y, x + w, y, r); this.closePath(); };
+  var last = ''; window.addEventListener('error', function (e) { last = e.message || last; });
+  setTimeout(function () { var b = document.querySelector('#boot .bar'); if (!b || !last) return; var p = document.createElement('p'); p.textContent = 'اللعبة ما اشتغلت على هذا الجهاز. حدّث الجوال أو المتصفح، أو افتحها من جهاز ثاني. (' + last.slice(0, 120) + ')'; b.parentNode.appendChild(p); }, 20000);
+})();
+</script>
+</head>
+<body>
+<canvas id="world" aria-label="محيط فيه جزيرة لكل محاضرة"></canvas>
+<main id="hud"></main>
+<div id="react" aria-live="polite"></div>
+<div id="pop" role="status"></div>
+<div id="boot"><h1>جزر الدوائية</h1><div class="bar"><i></i></div></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+{
+ "id": "l5-2",
+ "title": "مين نبح؟",
+ "set": "street",
+ "cast": [
+  "saud",
+  "noura",
+  "hinfluenzae",
+  "pneumococcus",
+  "dr"
+ ],
+ "lines": [
+  {
+   "w": "saud",
+   "ar": "سمعت كلب ينبح داخل البيت! طلع ولد أخوي!",
+   "en": "I heard a dog barking inside the house! It was my nephew!",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "left"
+    ],
+    [
+     "saud",
+     "run"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "هذا croup، من parainfluenza. كحة زي نباح الكلب.",
+   "en": "That is croup, from parainfluenza. A cough like a barking dog.",
+   "do": [
+    [
+     "noura",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "label",
+     "Parainfluenza = Croup",
+     "Barking cough"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "والزكام؟ راينو وكورونا. وحلق مع عيون حمر؟ أدينو.",
+   "en": "And the cold? Rhino and corona. Sore throat with red eyes? Adeno.",
+   "do": [
+    [
+     "dr",
+     "enter",
+     "top"
+    ],
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ],
+    [
+     "label",
+     "Rhino + Corona = Cold     Adeno = Throat + Red eyes",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وأنا نيوموكوكس، ساكن بالأذن والجيوب.",
+   "en": "I am pneumococcus, living in the ear and the sinuses.",
+   "do": [
+    [
+     "pneumococcus",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "low",
+     "pneumococcus"
+    ],
+    [
+     "label",
+     "S. pneumoniae = Otitis media + Sinusitis",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وأنا جاره هيموفيلس! بس لو كنت نوع b، أسد لك مجرى النفس كله!",
+   "en": "And I am his neighbour Haemophilus! But if I am type b, I block your whole airway!",
+   "do": [
+    [
+     "hinfluenzae",
+     "enter",
+     "right"
+    ],
+    [
+     "light",
+     "red"
+    ],
+    [
+     "cam",
+     "low",
+     "hinfluenzae"
+    ],
+    [
+     "label",
+     "H. influenzae type b = Epiglottitis",
+     "Emergency"
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "طفل حرارته عالية ويسيل لعابه وما يقدر يتنفس، واللهاة منفوخة. مين؟",
+    "o": [
+     "H. influenzae type b",
+     "Parainfluenza",
+     "Adenovirus"
+    ],
+    "a": 0,
+    "why": "Epiglottitis = Hib. ‏Parainfluenza كحة نباح."
+   }
+  },
+  {
+   "w": "saud",
+   "ar": "طيب وولد أخوي؟ ينبح ولا أعطيه عظمة؟",
+   "en": "And my nephew? Should I give him a bone?",
+   "do": [
+    [
+     "light",
+     "normal"
+    ],
+    [
+     "saud",
+     "hold",
+     "bone"
+    ],
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "sfx",
+     "laugh"
+    ],
+    [
+     "label",
+     ""
+    ]
+   ]
+  }
+ ]
+}

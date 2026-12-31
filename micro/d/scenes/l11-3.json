@@ -1,0 +1,201 @@
+{
+ "id": "l11-3",
+ "title": "HIV يسرق المصنع",
+ "set": "bloodstream",
+ "cast": [
+  "hiv",
+  "saud",
+  "dr",
+  "noura"
+ ],
+ "lines": [
+  {
+   "w": "germ",
+   "ar": "أنا HIV. ما أهجم على أي أحد. أبي القائد نفسه: خلية CD4.",
+   "en": "I am HIV. I do not attack just anyone. I want the commander himself: the CD4 cell.",
+   "do": [
+    [
+     "hiv",
+     "enter",
+     "left"
+    ],
+    [
+     "light",
+     "dark"
+    ],
+    [
+     "cam",
+     "low",
+     "hiv"
+    ],
+    [
+     "label",
+     "HIV",
+     "Enveloped · ssRNA · Retrovirus"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "يحتاج مفتاحين: CD4، ومعه CCR5 أو CXCR4. واحد ما يكفي.",
+   "en": "It needs two keys: CD4, plus CCR5 or CXCR4. One is not enough.",
+   "do": [
+    [
+     "light",
+     "normal"
+    ],
+    [
+     "dr",
+     "enter",
+     "right"
+    ],
+    [
+     "prop",
+     "key",
+     "pop",
+     "dr"
+    ],
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ],
+    [
+     "label",
+     "CD4 + CCR5 / CXCR4",
+     "مفتاحين"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "المية وعشرين يمسك الباب، والواحد وأربعين يدخلك. gp120 ثم gp41.",
+   "en": "The one-twenty holds the door, the forty-one lets you in. gp120, then gp41.",
+   "do": [
+    [
+     "noura",
+     "enter",
+     "left"
+    ],
+    [
+     "noura",
+     "point"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "label",
+     "gp120 = Attach     gp41 = Fuse",
+     "env gene"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "دخلت! الحين أقلب RNA إلى DNA، وأندس داخل ملفاتك، وأخلي مصنعك يصنعني!",
+   "en": "I am in! Now I turn RNA into DNA, hide in your files, and make your factory build me!",
+   "do": [
+    [
+     "hiv",
+     "invade"
+    ],
+    [
+     "fx",
+     "lightning"
+    ],
+    [
+     "cam",
+     "close",
+     "hiv"
+    ],
+    [
+     "label",
+     "Reverse transcription → Integration",
+     "pol enzymes"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "يعني دخل المصنع، وغيّر العقود، وصار المدير؟",
+   "en": "So he entered the factory, changed the contracts, and became the manager?",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "right"
+    ],
+    [
+     "saud",
+     "think"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ],
+    [
+     "label",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "بالضبط. والثلاث جينات: gag للهيكل، و pol للإنزيمات، و env للغلاف.",
+   "en": "Exactly. Three genes: gag for structure, pol for enzymes, env for the envelope.",
+   "do": [
+    [
+     "cam",
+     "over",
+     "dr"
+    ],
+    [
+     "label",
+     "gag = Structure · pol = Enzymes · env = Envelope",
+     ""
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "وش البروتين اللي يدمج غشاء الفيروس مع الخلية؟",
+    "o": [
+     "gp41",
+     "gp120",
+     "Integrase"
+    ],
+    "a": 0,
+    "why": "120 يمسك، و 41 يدمج."
+   }
+  },
+  {
+   "w": "dr",
+   "ar": "بعدها سنين بدون أعراض، والـCD4 تنزل بهدوء، لين توصل AIDS.",
+   "en": "Then years with no symptoms while CD4 falls quietly, until AIDS.",
+   "do": [
+    [
+     "light",
+     "red"
+    ],
+    [
+     "hiv",
+     "multiply",
+     12
+    ],
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "label",
+     "Acute → Chronic (CD4 ↓) → AIDS",
+     ""
+    ]
+   ]
+  }
+ ]
+}

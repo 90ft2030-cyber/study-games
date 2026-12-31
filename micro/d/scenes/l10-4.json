@@ -1,0 +1,175 @@
+{
+ "id": "l10-4",
+ "title": "محكمة التعاريف",
+ "set": "court",
+ "cast": [
+  "dr",
+  "saud",
+  "noura",
+  "jad"
+ ],
+ "lines": [
+  {
+   "w": "dr",
+   "ar": "محكمة! القضية: طالب ما يعرف يفرق بين empiric و definitive. ونص درجة على كل تعريف!",
+   "en": "Order! The case: a student who cannot tell empiric from definitive. Half a mark for each definition!",
+   "do": [
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "sfx",
+     "drum"
+    ],
+    [
+     "label",
+     "Empiric  ·  Definitive  ·  Prophylaxis",
+     "⭐ 100% in the exam"
+    ]
+   ]
+  },
+  {
+   "w": "jad",
+   "ar": "يا حضرة القاضي، أنا أعطي المضاد من نظرة وحدة!",
+   "en": "Your honour, I prescribe antibiotics at a single glance!",
+   "do": [
+    [
+     "jad",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "close",
+     "jad"
+    ],
+    [
+     "sfx",
+     "laugh"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "هذا اسمه empiric: تبدأ قبل ما تعرف الميكروب، على حسب المتوقع والمقاومة بمنطقتك.",
+   "en": "That is empiric: you start before knowing the organism, based on what is likely and on local resistance.",
+   "do": [
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ],
+    [
+     "label",
+     "EMPIRIC = before the organism is identified",
+     "Likely pathogens + local resistance + risk factors"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "وأنا انتظرت المزرعة، وعرفت الاسم، وصوّبت عليه. هذا definitive.",
+   "en": "I waited for the culture, learned the name, and aimed at it. That is definitive.",
+   "do": [
+    [
+     "noura",
+     "enter",
+     "right"
+    ],
+    [
+     "noura",
+     "point"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "label",
+     "DEFINITIVE = after culture + sensitivity",
+     "Aimed at the known pathogen"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "وأنا أخذت مضاد وما فيني شي! بس احتياط قبل العملية!",
+   "en": "And I took an antibiotic with nothing wrong with me! Just in case, before surgery!",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "left"
+    ],
+    [
+     "saud",
+     "jump"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "وهذا prophylaxis: ما فيه عدوى أصلًا، بس تمنعها. أول مرة تقول شي صح!",
+   "en": "And that is prophylaxis: no infection yet, you are preventing it. The first correct thing you ever said!",
+   "do": [
+    [
+     "cam",
+     "low",
+     "dr"
+    ],
+    [
+     "label",
+     "PROPHYLAXIS = prevent, no infection yet",
+     ""
+    ],
+    [
+     "fx",
+     "confetti"
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "المزرعة طلعت E. coli حساسة لدوا معين، فغيرنا العلاج له. وش صار اسمه؟",
+    "o": [
+     "Definitive therapy",
+     "Empiric therapy",
+     "Prophylaxis"
+    ],
+    "a": 0,
+    "why": "عرفنا الميكروب وحساسيته = definitive (targeted)."
+   }
+  },
+  {
+   "w": "jad",
+   "ar": "يعني قبل، وبعد، وما صار شي. فهمتها وأنا بالثمانين!",
+   "en": "So: before, after, and nothing happened yet. I got it, and I am eighty!",
+   "do": [
+    [
+     "jad",
+     "clap"
+    ],
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "sfx",
+     "applause"
+    ],
+    [
+     "label",
+     "Before · After · Prevent",
+     "قبل · بعد · وقاية"
+    ]
+   ]
+  }
+ ]
+}

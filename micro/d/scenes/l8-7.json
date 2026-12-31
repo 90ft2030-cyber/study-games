@@ -1,0 +1,233 @@
+{
+ "id": "l8-7",
+ "title": "برنامج: مين الميكروب؟",
+ "set": "stage",
+ "cast": [
+  "narr",
+  "saud",
+  "noura",
+  "ecoli",
+  "shigella",
+  "salmonella",
+  "vibrio"
+ ],
+ "lines": [
+  {
+   "w": "narr",
+   "ar": "مساء الخير! معكم برنامج: مين الميكروب! اللي يغلط يطيح بالماء!",
+   "en": "Good evening! This is: Who Is the Microbe! Whoever gets it wrong falls in the water!",
+   "do": [
+    [
+     "light",
+     "spot"
+    ],
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "sfx",
+     "applause"
+    ],
+    [
+     "fx",
+     "confetti"
+    ],
+    [
+     "saud",
+     "wave"
+    ]
+   ]
+  },
+  {
+   "w": "narr",
+   "ar": "المتسابق الأول: ما أتحرك، وما آكل lactose، وما أطلع ريحة. وعشرة مني تكفيك!",
+   "en": "Contestant one: I do not move, I do not ferment lactose, I make no smell. And ten of me are enough!",
+   "do": [
+    [
+     "cam",
+     "dolly",
+     "saud"
+    ],
+    [
+     "sfx",
+     "drum"
+    ],
+    [
+     "light",
+     "dark"
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "مين؟",
+    "o": [
+     "Shigella",
+     "Salmonella",
+     "Vibrio cholerae",
+     "E. coli"
+    ],
+    "a": 0,
+    "why": "Non-motile + H2S سالب + جرعة 10-100 = Shigella."
+   }
+  },
+  {
+   "w": "narr",
+   "ar": "المتسابق الثاني: ريحتي بيض خايس، وأسكن المرارة، وصديقتي الدجاجة.",
+   "en": "Contestant two: I smell of rotten eggs, I live in the gallbladder, and my friend is the chicken.",
+   "do": [
+    [
+     "shigella",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "sfx",
+     "chicken"
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "مين؟",
+    "o": [
+     "Salmonella",
+     "Shigella",
+     "EHEC",
+     "Vibrio cholerae"
+    ],
+    "a": 0,
+    "why": "H2S موجب + carrier بالمرارة + دجاج = Salmonella."
+   }
+  },
+  {
+   "w": "narr",
+   "ar": "المتسابق الثالث: شكلي فاصلة، وما أدخل الدم، وأفتح لك الحنفية لتر بالساعة.",
+   "en": "Contestant three: I look like a comma, I never enter the blood, and I open your tap one litre an hour.",
+   "do": [
+    [
+     "salmonella",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "sfx",
+     "splash"
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "مين؟",
+    "o": [
+     "Vibrio cholerae",
+     "ETEC",
+     "Salmonella",
+     "EIEC"
+    ],
+    "a": 0,
+    "why": "Comma + noninvasive + 1 L/hour = Vibrio. ‏ETEC عشرين لتر باليوم."
+   }
+  },
+  {
+   "w": "narr",
+   "ar": "والأخير: أربع إخوان من عائلة وحدة. T مسافر، H دم، I يقتحم، P بزران.",
+   "en": "And the last: four brothers of one family. T travels, H bleeds, I invades, P bothers babies.",
+   "do": [
+    [
+     "vibrio",
+     "enter",
+     "left"
+    ],
+    [
+     "ecoli",
+     "enter",
+     "right"
+    ],
+    [
+     "label",
+     "T Traveller · H Hemorrhagic · I Invade · P Pediatric",
+     "E. coli family"
+    ],
+    [
+     "cam",
+     "orbit",
+     "ecoli"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "لخبطتهم بالاختبار؟ شف الحرف، وانتهى الموضوع.",
+   "en": "Confused in the exam? Look at the letter, and that is it.",
+   "do": [
+    [
+     "noura",
+     "point"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "أنا فاهم كل شي! أنا دكتور! أنا...",
+   "en": "I understand everything! I am a doctor! I am...",
+   "do": [
+    [
+     "label",
+     ""
+    ],
+    [
+     "saud",
+     "dance"
+    ],
+    [
+     "cam",
+     "low",
+     "saud"
+    ]
+   ]
+  },
+  {
+   "w": "narr",
+   "ar": "وطاح بالماء. تصبحون على خير!",
+   "en": "And he fell in the water. Good night!",
+   "do": [
+    [
+     "saud",
+     "fall"
+    ],
+    [
+     "fx",
+     "splash"
+    ],
+    [
+     "sfx",
+     "splash"
+    ],
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "fx",
+     "confetti"
+    ]
+   ]
+  }
+ ]
+}

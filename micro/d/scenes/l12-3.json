@@ -1,0 +1,189 @@
+{
+ "id": "l12-3",
+ "title": "رصاصة الكلب",
+ "set": "street",
+ "cast": [
+  "saud",
+  "rabies",
+  "dr",
+  "noura"
+ ],
+ "lines": [
+  {
+   "w": "saud",
+   "ar": "يا حلو الكلب! تعال! شكله سليم ومبسوط... آآآه! عضني!",
+   "en": "What a cute dog! Come here! He looks healthy and happy... Aaah! He bit me!",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "left"
+    ],
+    [
+     "saud",
+     "jump"
+    ],
+    [
+     "cam",
+     "shake",
+     "saud"
+    ],
+    [
+     "fx",
+     "blood"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "أنا فيروس السعار! شكلي رصاصة، وأكون باللعاب قبل ما يبان المرض على الكلب!",
+   "en": "I am the rabies virus! Shaped like a bullet, and I am in the saliva before the dog looks ill!",
+   "do": [
+    [
+     "rabies",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "low",
+     "rabies"
+    ],
+    [
+     "label",
+     "Rabies virus",
+     "Bullet-shaped · Enveloped ssRNA · Rhabdoviridae"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "يبدأ بالعضلة، ثم يركب العصب ويمشي لورا، لفوق، لين المخ. وبعدها ينزل للعاب.",
+   "en": "It starts in the muscle, then rides the nerve backwards, up to the brain. Then it goes down to the saliva.",
+   "do": [
+    [
+     "dr",
+     "enter",
+     "top"
+    ],
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ],
+    [
+     "label",
+     "Muscle → Nerve (retrograde) → Brain → Saliva",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "أبي مويه... لا! لا تقرب المويه! بلعي يوجعني!",
+   "en": "I want water... no! Keep it away! Swallowing hurts!",
+   "do": [
+    [
+     "saud",
+     "panic"
+    ],
+    [
+     "light",
+     "dark"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ],
+    [
+     "label",
+     "Hydrophobia",
+     "Painful swallowing, not a psychological fear"
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "هذا كابوس يا سعود. اصحى! توك معضوض، وفيه وقت.",
+   "en": "It is a nightmare, Saud. Wake up! You were just bitten, there is still time.",
+   "do": [
+    [
+     "light",
+     "normal"
+    ],
+    [
+     "noura",
+     "enter",
+     "right"
+    ],
+    [
+     "noura",
+     "clap"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "label",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "ثلاث خطوات: غسّل الجرح، ثم immune globulin جاهز، ثم لقاح ميت يدرب جسمك. ما فيه دوا للفيروس نفسه.",
+   "en": "Three steps: clean the wound, give ready-made immune globulin, then a killed vaccine that trains the body. There is no antiviral.",
+   "do": [
+    [
+     "cam",
+     "over",
+     "dr"
+    ],
+    [
+     "label",
+     "1 Clean   2 Immune globulin (passive)   3 Killed vaccine (active)",
+     ""
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "وش أول شي تسويه بعد العضة؟",
+    "o": [
+     "Clean the wound",
+     "Wait for symptoms",
+     "Give an antiviral"
+    ],
+    "a": 0,
+    "why": "غسّل الجرح أول. وما فيه antiviral للـrabies."
+   }
+  },
+  {
+   "w": "saud",
+   "ar": "من اليوم أربي سمكة.",
+   "en": "From today I am keeping a fish.",
+   "do": [
+    [
+     "saud",
+     "hold",
+     "fish"
+    ],
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "sfx",
+     "boing"
+    ],
+    [
+     "label",
+     ""
+    ]
+   ]
+  }
+ ]
+}

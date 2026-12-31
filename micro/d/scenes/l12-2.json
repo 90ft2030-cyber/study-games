@@ -1,0 +1,188 @@
+{
+ "id": "l12-2",
+ "title": "مين اللي بالمخ؟",
+ "set": "brain",
+ "cast": [
+  "pneumococcus",
+  "gbs",
+  "listeria",
+  "dr",
+  "noura",
+  "saud"
+ ],
+ "lines": [
+  {
+   "w": "dr",
+   "ar": "الثلاث الكبار للـ meningitis: نيسيريا، ونيوموكوكس، وهيموفيلس نوع b.",
+   "en": "The big three of meningitis: Neisseria, pneumococcus, and Haemophilus type b.",
+   "do": [
+    [
+     "dr",
+     "enter",
+     "top"
+    ],
+    [
+     "cam",
+     "wide"
+    ],
+    [
+     "label",
+     "N. meningitidis · S. pneumoniae · Hib",
+     "Common causes"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "أنا نيوموكوكس. عندي سلاحين بس: كبسولة، و IgA protease. ويكفوني!",
+   "en": "I am pneumococcus. I have only two weapons: a capsule and IgA protease. And they are enough!",
+   "do": [
+    [
+     "pneumococcus",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "low",
+     "pneumococcus"
+    ],
+    [
+     "label",
+     "S. pneumoniae",
+     "Capsule + IgA protease"
+    ]
+   ]
+  },
+  {
+   "w": "germ",
+   "ar": "وأنا ستربت B. أنتظر عند باب الولادة. B يعني birth!",
+   "en": "And I am group B strep. I wait at the door of birth. B is for birth!",
+   "do": [
+    [
+     "gbs",
+     "enter",
+     "right"
+    ],
+    [
+     "cam",
+     "close",
+     "gbs"
+    ],
+    [
+     "label",
+     "Group B Strep = S. agalactiae",
+     "B = Birth · 25% of women"
+    ]
+   ]
+  },
+  {
+   "w": "saud",
+   "ar": "البزر رقبته لينة، يعني ما فيه شي صح؟",
+   "en": "The baby's neck is soft, so nothing is wrong, right?",
+   "do": [
+    [
+     "saud",
+     "enter",
+     "left"
+    ],
+    [
+     "saud",
+     "think"
+    ],
+    [
+     "cam",
+     "close",
+     "saud"
+    ],
+    [
+     "label",
+     ""
+    ]
+   ]
+  },
+  {
+   "w": "noura",
+   "ar": "غلط خطير! المولود ما تقسى رقبته. شف الحرارة، والترجيع، وما يرضع.",
+   "en": "A dangerous mistake! A newborn's neck does not stiffen. Look for fever, vomiting and poor feeding.",
+   "do": [
+    [
+     "noura",
+     "enter",
+     "right"
+    ],
+    [
+     "noura",
+     "angry"
+    ],
+    [
+     "cam",
+     "shake",
+     "noura"
+    ],
+    [
+     "label",
+     "Neonate : NO stiff neck",
+     "Fever · Vomiting · Poor feeding · Irritability"
+    ]
+   ]
+  },
+  {
+   "w": "dr",
+   "ar": "والتشخيص من السائل: عكر، البروتين طالع، والسكر نازل، ومليان neutrophils.",
+   "en": "Diagnosis comes from the fluid: cloudy, protein up, glucose down, and full of neutrophils.",
+   "do": [
+    [
+     "prop",
+     "syringe",
+     "pop",
+     "dr"
+    ],
+    [
+     "cam",
+     "dolly",
+     "dr"
+    ],
+    [
+     "label",
+     "CSF: Cloudy · Protein ↑ · Glucose ↓ · Neutrophils",
+     ""
+    ]
+   ]
+  },
+  {
+   "quiz": {
+    "q": "سائل مخ عكر، بروتينه عالي وسكره نازل. وش النوع؟",
+    "o": [
+     "Bacterial meningitis",
+     "Normal CSF",
+     "Botulism"
+    ],
+    "a": 0,
+    "why": "عكر + سكر نازل + neutrophils = بكتيري."
+   }
+  },
+  {
+   "w": "noura",
+   "ar": "ولستيريا؟ للكبار بالسن، والمواليد، واللي مناعته ضعيفة.",
+   "en": "And Listeria? For the elderly, newborns, and weak immunity.",
+   "do": [
+    [
+     "listeria",
+     "enter",
+     "left"
+    ],
+    [
+     "cam",
+     "close",
+     "noura"
+    ],
+    [
+     "label",
+     "Listeria : Elderly · Neonates · Immunocompromised",
+     ""
+    ]
+   ]
+  }
+ ]
+}
